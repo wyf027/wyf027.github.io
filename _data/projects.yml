@@ -1,3 +1,27 @@
+- name: Devframe 元素检查扩展
+  description: 选中页面元素，查看结构，在 Elements 中继续定位。
+  tags:
+    - Chrome DevTools
+    - JavaScript
+    - TailwindCSS
+  preview_url: /projects/devframe-demo/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/devframe-demo
+  demo: devframe
+  category: 工具
+  action: 放大查看扩展界面
+
+- name: RAG 全流程可视化
+  description: 可视化文档切分、检索、重排与答案生成过程。
+  tags:
+    - RAG
+    - JavaScript
+    - TailwindCSS
+  preview_url: https://wyf-rag-flow-demo.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/rag-flow-demo
+  demo: rag
+  category: AI
+  action: 运行检索并查看步骤
+
 - name: le-e 终端刷题工作区
   description: 在终端浏览题库、阅读题面、使用 Micro 编码并测试提交，附安装与登录指南。
   tags:
@@ -5,7 +29,45 @@
     - TypeScript
     - TUI
   preview_url: https://wyf-le-e.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/le-e
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/le-e
+  demo: le-e
+  category: 工具
+  action: 查看终端工作区
+
+- name: SiteHub 站点管理
+  description: 自动同步四个平台的站点，按项目截图浏览、搜索和筛选。
+  tags:
+    - React
+    - Node.js
+    - Netlify
+  preview_url: https://wyfhub.netlify.app/
+  demo: sitehub
+  category: 工具
+  action: 按平台筛选并切换视图
+
+- name: LeetCode 算法可视化推演
+  description: 用交互动画和分步说明理解算法题。
+  tags:
+    - Algorithms
+    - JavaScript
+    - TailwindCSS
+  preview_url: https://wyf-leetcode-interactive.vercel.app/
+  source_url: https://github.com/wyf027/algorithm-visualization/tree/main/project/leetcode-interactive
+  demo: leetcode
+  category: 算法
+  action: 筛选二分查找题目
+
+- name: 道德经交互翻页书册
+  description: 翻阅八十一章原文与山水插画，支持章目跳转、缩放和放大镜。
+  tags:
+    - HTML
+    - TailwindCSS
+    - 翻页书册
+  preview_url: https://wyf-daodejing-atlas.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/daodejing-atlas
+  demo: daodejing
+  category: 阅读
+  action: 翻阅图文书页
 
 - name: AI 截图转前端代码
   description: 上传截图，使用自己的模型 Key 生成并预览前端代码。
@@ -15,32 +77,20 @@
     - FastAPI
   preview_url: https://screenshot-to-code-blue.vercel.app/
   source_url: https://github.com/wyf027/screenshot-to-code
+  demo: screenshot-to-code
+  category: AI
+  action: 选择文字生成示例
 
-- name: 道德经交互翻页书册
-  description: 翻阅八十一章原文与山水插画，支持章目跳转、缩放和放大镜。
+- name: Codeforces · AtCoder 中文题库
+  description: 收录 20,470 道中文算法题，支持来源、算法标签、关键词筛选及比赛目录浏览。
   tags:
+    - 算法
+    - Python
     - HTML
-    - TailwindCSS
-    - 翻页书册
-  preview_url: https://wyf-daodejing-atlas.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/daodejing-atlas
-
-- name: JavaScript 浏览器小游戏合集
-  description: 收录多种可直接游玩的经典浏览器小游戏。
-  tags:
-    - HTML
-    - JavaScript
-    - TailwindCSS
-  preview_url: https://wyf-classic-games.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/classic-games
-
-- name: HTML 原生文档流式更新
-  description: 演示浏览器原生文档流式更新与局部渲染能力。
-  tags:
-    - HTML
-    - Browser API
-  preview_url: https://wyf-declarative-partial-updates-dem.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/declarative-partial-updates-demo
+  preview_url: https://wyf-cp-zh.vercel.app/
+  demo: cp-zh
+  category: 算法
+  action: 筛选动态规划题目
 
 - name: 拖拽排序与 FLIP 动画
   description: 对比原生拖放、FLIP 动画与 Sortable 排序方案。
@@ -49,93 +99,10 @@
     - JavaScript
     - TailwindCSS
   preview_url: https://wyf-drag-sort.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/drag-sort
-
-- name: JavaScript 设计模式实验室
-  description: 通过浏览器示例理解设计原则、策略模式和状态模式。
-  tags:
-    - JavaScript
-    - Design Patterns
-    - TailwindCSS
-  preview_url: https://wyf-design-pattern.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/design-pattern
-
-- name: LeetCode 算法可视化推演
-  description: 用交互动画和分步说明理解算法题。
-  tags:
-    - Algorithms
-    - JavaScript
-    - TailwindCSS
-  preview_url: https://wyf-leetcode-interactive.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/leetcode-interactive
-
-- name: 类 WebContainer 浏览器沙箱
-  description: 基于 Nodepod，支持虚拟文件系统、终端与 Node HTTP 服务预览。
-  tags:
-    - React
-    - Nodepod
-    - Vite
-  preview_url: https://wyf-nodepod-demo.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/nodepod-demo
-
-- name: File API 文件识别与预览
-  description: 演示文件选择、识别与浏览器内预览流程。
-  tags:
-    - HTML
-    - File API
-    - TailwindCSS
-  preview_url: https://wyf-open-file-viewer-demo.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/open-file-viewer-demo
-
-- name: RAG 全流程可视化
-  description: 可视化文档切分、检索、重排与答案生成过程。
-  tags:
-    - RAG
-    - JavaScript
-    - TailwindCSS
-  preview_url: https://wyf-rag-flow-demo.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/rag-flow-demo
-
-- name: React 状态与列表渲染实验
-  description: 用小型示例观察 React 状态更新与列表渲染。
-  tags:
-    - React
-    - JavaScript
-  preview_url: https://wyf-react-demo.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/react-demo
-
-- name: 截图复刻提示词编排
-  description: 把截图复刻需求整理成工作流、提示词与 JSON。
-  tags:
-    - HTML
-    - Workflow
-    - TailwindCSS
-  preview_url: https://wyf-screenshot-workflow-lite.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/screenshot-workflow-lite
-
-- name: 经典文献图册导航
-  description: 汇集庄子、菜根谭等经典作品的图册阅读入口。
-  tags:
-    - HTML
-    - 阅读
-  preview_url: https://wyf-classic-atlas.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/classic-atlas
-
-- name: 科幻图册静态阅读索引
-  description: 浏览海底两万里、时间机器等公版科幻作品的简中图册索引。
-  tags:
-    - HTML
-    - 科幻
-  preview_url: https://wyf-classic-sci-fi-atlas.vercel.app/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/classic-sci-fi-atlas
-
-- name: Next.js 作品聚合导航
-  description: 集中浏览个人项目及其在线演示入口。
-  tags:
-    - Next.js
-    - 作品集
-  preview_url: https://wyf001.vercel.app/
-  source_url: https://github.com/wyf027/project-list
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/drag-sort
+  demo: drag-sort
+  category: 实验
+  action: 拖动列表重排
 
 - name: Vue 思维导图编辑器
   description: 在线整理思路与节点，体验思维导图编辑界面。
@@ -144,32 +111,90 @@
     - Vite
     - 思维导图
   preview_url: https://vite-vue3-kohl.vercel.app/
+  demo: mindmap
+  category: 工具
+  action: 平移与缩放节点
 
-- name: Web3 多钱包连接与账户交互
-  description: 演示 Web3 钱包连接与账户交互界面。
+- name: File API 文件识别与预览
+  description: 演示文件选择、识别与浏览器内预览流程。
   tags:
-    - Web3
-    - TypeScript
-    - React
-  preview_url: https://w-web3-connector.vercel.app/
-  source_url: https://github.com/wyf027/w-wallet-sdk
+    - HTML
+    - File API
+    - TailwindCSS
+  preview_url: https://wyf-open-file-viewer-demo.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/open-file-viewer-demo
+  demo: file-viewer
+  category: 工具
+  action: 切换文件格式
 
-- name: 互动情书展示
-  description: 用网页呈现情书与恋爱故事。
+- name: 经典文献图册导航
+  description: 汇集庄子、菜根谭等经典作品的图册阅读入口。
   tags:
+    - HTML
+    - 阅读
+  preview_url: https://wyf-classic-atlas.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/classic-atlas
+  demo: classics
+  category: 阅读
+  action: 打开庄子图册
+
+- name: 科幻图册静态阅读索引
+  description: 浏览海底两万里、时间机器等公版科幻作品的简中图册索引。
+  tags:
+    - HTML
+    - 科幻
+  preview_url: https://wyf-classic-sci-fi-atlas.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/classic-sci-fi-atlas
+  demo: sci-fi
+  category: 阅读
+  action: 切换海底两万里的章节
+
+- name: JavaScript 浏览器小游戏合集
+  description: 收录多种可直接游玩的经典浏览器小游戏。
+  tags:
+    - HTML
     - JavaScript
-    - 互动网页
-  preview_url: https://yf-love-story.vercel.app/
-  source_url: https://github.com/wyf027/love-story
+    - TailwindCSS
+  preview_url: https://wyf-classic-games.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/classic-games
+  demo: classic-games
+  category: 实验
+  action: 搜索小游戏
 
-- name: DEX 代币兑换与流动性交互
-  description: 展示去中心化交易所的代币兑换与流动性管理界面。
+- name: 截图复刻提示词编排
+  description: 把截图复刻需求整理成工作流、提示词与 JSON。
   tags:
-    - Next.js
-    - Web3
-    - DEX
-  preview_url: https://w-swap-frontend.vercel.app/
-  source_url: https://github.com/wyf027/w-swap-frontend
+    - HTML
+    - Workflow
+    - TailwindCSS
+  preview_url: https://wyf-screenshot-workflow-lite.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/screenshot-workflow-lite
+  demo: screenshot-workflow
+  category: AI
+  action: 更换技术栈并生成工作流
+
+- name: 类 WebContainer 浏览器沙箱
+  description: 基于 Nodepod，支持虚拟文件系统、终端与 Node HTTP 服务预览。
+  tags:
+    - React
+    - Nodepod
+    - Vite
+  preview_url: https://wyf-nodepod-demo.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/nodepod-demo
+  demo: nodepod
+  category: 工具
+  action: 拖放工作区面板
+
+- name: HTML 原生文档流式更新
+  description: 演示浏览器原生文档流式更新与局部渲染能力。
+  tags:
+    - HTML
+    - Browser API
+  preview_url: https://wyf-declarative-partial-updates-dem.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/declarative-partial-updates-demo
+  demo: html-stream
+  category: 实验
+  action: 观察订单模块依次更新
 
 - name: LowCode 拖拽式页面搭建
   description: 通过拖拽布局和配置组件，体验可视化页面搭建。
@@ -179,20 +204,64 @@
     - 低代码
   preview_url: https://wyf-low-code.vercel.app/#/?diy=true
   source_url: https://github.com/wyf027/low-code
+  demo: lowcode
+  category: 工具
+  action: 切换页面模板
 
-- name: Devframe 元素检查扩展
-  description: 选中页面元素，查看结构，在 Elements 中继续定位。
+- name: JavaScript 设计模式实验室
+  description: 通过浏览器示例理解设计原则、策略模式和状态模式。
   tags:
-    - Chrome DevTools
     - JavaScript
+    - Design Patterns
     - TailwindCSS
-  preview_url: /projects/devframe-demo/
-  source_url: https://github.com/wyf027/leetcode-solu/tree/main/project/devframe-demo
+  preview_url: https://wyf-design-pattern.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/design-pattern
+  demo: design-pattern
+  category: 实验
+  action: 切换电器状态
 
-- name: Codeforces · AtCoder 中文题库
-  description: 收录 20,470 道中文算法题，支持来源、算法标签、关键词筛选及比赛目录浏览。
+- name: React 状态与列表渲染实验
+  description: 用小型示例观察 React 状态更新与列表渲染。
   tags:
-    - 算法
-    - Python
-    - HTML
-  preview_url: https://wyf-cp-zh.vercel.app/
+    - React
+    - JavaScript
+  preview_url: https://wyf-react-demo.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/react-demo
+  demo: react-list
+  category: 实验
+  action: 点击列表改变顺序
+
+- name: 互动情书展示
+  description: 用网页呈现情书与恋爱故事。
+  tags:
+    - JavaScript
+    - 互动网页
+  preview_url: https://wyf-and-zb.netlify.app/
+  source_url: https://github.com/wyf027/love-story
+  demo: love-story
+  category: 实验
+  action: 打开互动信封
+
+- name: Web3 多钱包连接与账户交互
+  description: 演示 Web3 钱包连接与账户交互界面。
+  tags:
+    - Web3
+    - TypeScript
+    - React
+  preview_url: https://w-web3-connector.vercel.app/
+  source_url: https://github.com/wyf027/w-wallet-sdk
+  demo: wallet
+  category: Web3
+  action: 浏览钱包选项
+
+- name: DEX 代币兑换与流动性交互
+  description: 展示去中心化交易所的代币兑换与流动性管理界面。
+  tags:
+    - Next.js
+    - Web3
+    - DEX
+  preview_url: https://w-swap-frontend.vercel.app/
+  source_url: https://github.com/wyf027/w-swap-frontend
+  demo: swap
+  category: Web3
+  action: 切换费率和流动性面板

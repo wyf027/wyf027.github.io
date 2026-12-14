@@ -1,0 +1,25 @@
+- company: 甄才智能科技
+  icon: 甄
+  role: AI 全栈工程师
+  period: 2026.04 — 至今
+  detail: 开发数字人面试系统和招聘智能体，处理面试评估与 A2A 协作流程。
+- company: 拓维科技
+  icon: 拓
+  role: Web 前端 · Python Web
+  period: 2025.08 — 2026.04
+  detail: 为 TCL ChatApe 开发大模型对话、工作流和知识库功能。
+- company: 上海科之锐人才咨询有限公司
+  icon: 科
+  role: 前端开发 · OD（D3）
+  period: 2022.08 — 2025.08
+  detail: 开发华为 3MS 社区功能，维护时习知平台富文本编辑器。
+- company: 中软国际
+  icon: 中
+  role: Web 前端工程师
+  period: 2018.09 — 2022.08
+  detail: 使用 Vue、ECharts 和 OpenLayers 开发数据可视化应用。
+- company: 西安冰雪网络
+  icon: 冰
+  role: Web 前端工程师
+  period: 2018.01 — 2018.08
+  detail: 从设计稿搭建企业网站和响应式页面。

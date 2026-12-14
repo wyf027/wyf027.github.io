@@ -1,64 +1,131 @@
 ---
-layout: default
+layout: portfolio
 menu: home
+title: 吴杨帆 · AI 全栈与 Web 前端
 ---
-
-<section class="site-wrap hero tw-grid tw-gap-12 tw-py-20 lg:tw-grid-cols-[1fr_260px] lg:tw-items-end lg:tw-py-28">
-    <div>
-        <p class="eyebrow tw-flex tw-items-center tw-gap-3"><span class="status-dot" aria-hidden="true"></span>A PERSONAL SPACE ON THE WEB</p>
-        <h1 class="hero-title tw-mt-8 tw-mb-8">把想法写成代码，<br><span class="tw-text-muted">把经历留成文字。</span></h1>
-        <p class="hero-description tw-max-w-xl tw-text-muted">我是吴杨帆。一名前端开发者，在这里记录技术、分享作品，也保留那些值得反复琢磨的想法。</p>
-        <div class="tw-mt-10 tw-flex tw-flex-wrap tw-gap-4">
-            <a class="button-primary" href="#projects">探索作品 <span aria-hidden="true">↗</span></a>
-            <a class="button-secondary" href="{{ '/blog' | relative_url }}">阅读文章 <span aria-hidden="true">→</span></a>
+<!doctype html>
+<html lang="zh-CN" id="top" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="吴杨帆的个人主页，收录工作经历、开发者工具、AI 应用、算法可视化和技术笔记。">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/assets/images/favicon.png">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace:'index.html','' }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="/feed.xml">
+  <script>try{if(localStorage.getItem('wyf-blog-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+  <link rel="stylesheet" href="/assets/css/portfolio.css">
+  <script defer src="/assets/js/portfolio.js"></script>
+</head>
+<body>
+  {% include home-icons.html %}
+  <a class="skip" href="#projects">跳到项目</a>
+  <main>
+    <header class="hero">
+      <div>
+        <h1>Hi, 我是吴杨帆 <span class="wave" aria-hidden="true">👋</span></h1>
+        <p>AI 全栈工程师，专注 Web 前端与智能体应用。</p>
+      </div>
+      <a href="/about" class="photo" aria-label="关于吴杨帆"><img src="/assets/images/myself.jpg" alt="吴杨帆" width="128" height="128"></a>
+    </header>
+    <section id="about">
+      <h2>关于我</h2>
+      <p class="intro">我在甄才智能科技开发数字人面试系统和招聘智能体，也是 <a href="/open-source">Vue 3 的开源贡献者</a>。工作之余，我喜欢做<a href="#projects">开发者工具</a>，用动画讲清算法，把踩过的坑写成<a href="/blog">技术笔记</a>。</p>
+    </section>
+    <section id="work">
+      <div class="group-title"><h2>工作经历</h2><a class="sub" href="/resume/">完整简历 <svg><use href="#i-ArrowUpRight"/></svg></a></div>
+      {% for job in site.data.experience %}
+      <details>
+        <summary>
+          <span class="monogram m{{ forloop.index }}" aria-hidden="true">{{ job.icon }}</span>
+          <span class="position"><strong>{{ job.company }} <svg><use href="#i-ChevronRight"/></svg></strong><span>{{ job.role }}</span></span>
+          <small>{{ job.period }}</small>
+        </summary>
+        <p>{{ job.detail }}</p>
+      </details>
+      {% endfor %}
+    </section>
+    <section id="education">
+      <h2>教育背景</h2>
+      <div class="school"><span class="monogram"><svg><use href="#i-GraduationCap"/></svg></span><strong>河南农业大学</strong><small>2013.09 — 2017.06</small></div>
+    </section>
+    <section id="skills">
+      <h2>技术栈</h2>
+      <div class="chips">{% assign skills = 'TypeScript,React,Vue,Next.js,Node.js,Python,Go,SQL,Redis,Docker,MCP' | split: ',' %}{% for skill in skills %}<span>{{ skill }}</span>{% endfor %}</div>
+    </section>
+    <section id="projects">
+      <div class="center">
+        <span class="label">Projects</span>
+        <h2>我的作品</h2>
+        <p>点击动图放大查看，或直接<a href="https://wyfhub.netlify.app/" target="_blank" rel="noopener noreferrer">浏览全部站点 ↗</a></p>
+      </div>
+      <div class="filters" hidden>
+        <div class="options" role="group" aria-label="筛选作品">
+          {% assign categories = '全部,AI,工具,算法,实验,阅读,Web3' | split: ',' %}
+          {% for category in categories %}<button type="button" data-group="{{ category }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}">{{ category }}</button>{% endfor %}
         </div>
-    </div>
-    <aside class="hero-aside tw-border-t tw-border-line tw-pt-6">
-        <p class="eyebrow">DESIGN · CODE · NOTES</p>
-        <p class="tw-mt-5 tw-text-sm tw-leading-7 tw-text-muted">从一个小想法开始，<br>让它成为可以体验的作品。</p>
-        <div class="tw-mt-8 tw-grid tw-grid-cols-2 tw-gap-6">
-            <div><span class="stat-number">{{ site.data.projects | size }}</span><span class="tw-block tw-mt-2 tw-text-xs tw-text-muted">在线作品</span></div>
-            <div><span class="stat-number">{{ site.posts | size }}</span><span class="tw-block tw-mt-2 tw-text-xs tw-text-muted">篇记录</span></div>
-        </div>
-    </aside>
-</section>
-
-<section id="projects" class="site-wrap tw-border-t tw-border-line tw-py-16 md:tw-py-20">
-    <div class="section-heading tw-mb-10 tw-flex tw-flex-wrap tw-items-end tw-justify-between tw-gap-5">
-        <div><p class="eyebrow">01 / SELECTED WORK</p><h2 class="tw-mt-3 tw-mb-0 tw-text-3xl tw-font-medium">想法的具体形状<span class="section-count">{{ site.data.projects | size }}</span></h2></div>
-        <a class="text-link" href="{{ site.github_url }}" target="_blank" rel="noopener noreferrer">在 GitHub 探索更多 <span aria-hidden="true">↗</span></a>
-    </div>
-    <div class="tw-grid tw-gap-4 md:tw-grid-cols-2 lg:tw-grid-cols-3">
+        <button id="motion" type="button" aria-label="暂停动图" title="暂停动图"><svg><use href="#i-Pause"/></svg></button>
+      </div>
+      <span id="results" role="status" class="sr"></span>
+      <div class="grid">
         {% for project in site.data.projects %}
-        <article class="project-card tw-flex tw-min-w-0 tw-flex-col tw-rounded-2xl tw-border tw-border-line tw-bg-surface tw-p-7">
-            <div class="tw-mb-8 tw-flex tw-items-center tw-justify-between tw-text-xs tw-text-muted"><span class="project-number">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><span>{{ project.tags | first }}</span></div>
-            <h3 class="tw-m-0 tw-text-xl tw-font-medium tw-leading-snug">{{ project.name }}</h3>
-            <p class="tw-mt-4 tw-mb-5 tw-flex-1 tw-text-sm tw-leading-7 tw-text-muted">{{ project.description }}</p>
-            <div class="tw-flex tw-flex-wrap tw-gap-2">{% for tag in project.tags %}<span class="project-tag">{{ tag }}</span>{% endfor %}</div>
-            <div class="tw-mt-7 tw-flex tw-items-center tw-justify-between tw-gap-4 tw-border-t tw-border-line tw-pt-5 tw-text-sm">
-                <a class="text-link" href="{{ project.preview_url }}" target="_blank" rel="noopener noreferrer" aria-label="在线预览：{{ project.name | escape }}">在线预览 <span aria-hidden="true">↗</span></a>
-                {% if project.source_url %}<a class="source-link" href="{{ project.source_url }}" target="_blank" rel="noopener noreferrer" aria-label="查看源码：{{ project.name | escape }}">源码 <span aria-hidden="true">↗</span></a>{% endif %}
+        <article data-category="{{ project.category }}">
+          <button class="film" type="button" aria-label="放大演示：{{ project.action | escape }}" aria-haspopup="dialog">
+            <video muted playsinline loop preload="none" tabindex="-1" aria-hidden="true" poster="/assets/demos/{{ project.demo }}.jpg" data-src="/assets/demos/{{ project.demo }}.mp4"></video>
+            <span aria-hidden="true"><svg><use href="#i-Expand"/></svg></span>
+          </button>
+          <div class="copy">
+            <h3>{{ project.name | escape }}</h3>
+            <p>{{ project.description | escape }}</p>
+            <div class="tags">{% for tag in project.tags %}<span>{{ tag | escape }}</span>{% endfor %}</div>
+            <div class="links">
+              <a class="visit" href="{{ project.preview_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="在线预览：{{ project.name | escape }}"><svg><use href="#i-Globe"/></svg>在线预览</a>
+              {% if project.source_url %}<a href="{{ project.source_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="查看源码：{{ project.name | escape }}"><svg><use href="#i-Github"/></svg>源码</a>{% endif %}
             </div>
+          </div>
         </article>
         {% endfor %}
-    </div>
-</section>
-
-<section class="site-wrap tw-border-t tw-border-line tw-py-16 md:tw-py-20" aria-labelledby="journal-title">
-    <div class="section-heading tw-mb-8 tw-flex tw-flex-wrap tw-items-end tw-justify-between tw-gap-5">
-        <div><p class="eyebrow">02 / THE JOURNAL</p><h2 id="journal-title" class="tw-mt-3 tw-mb-0 tw-text-3xl tw-font-medium">记录与思考</h2></div>
-        <a class="text-link" href="{{ '/blog' | relative_url }}">全部文章 <span aria-hidden="true">→</span></a>
-    </div>
-    <ol class="journal-list tw-list-none tw-p-0">
-        {% for post in paginator.posts %}
-        <li class="journal-row tw-border-b tw-border-line tw-py-7">
-            <a class="tw-grid tw-gap-3 md:tw-grid-cols-[120px_1fr_24px] md:tw-gap-8" href="{{ post.url | relative_url }}">
-                <time class="tw-text-sm tw-text-muted" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time>
-                <div><h3 class="tw-m-0 tw-text-xl tw-font-medium tw-leading-relaxed">{{ post.title }}</h3><p class="tw-mt-3 tw-mb-0 tw-text-sm tw-leading-7 tw-text-muted">{{ post.excerpt | strip_html | truncate: 130 }}</p></div>
-                <span class="tw-hidden tw-text-muted md:tw-block" aria-hidden="true">↗</span>
-            </a>
-        </li>
+      </div>
+    </section>
+    <section id="journal">
+      <div class="group-title"><h2>技术笔记</h2><a href="/blog" class="sub">全部文章 <svg><use href="#i-ArrowUpRight"/></svg></a></div>
+      {% for post in paginator.posts %}
+      <a class="entry" href="{{ post.url | relative_url }}"><span>{{ post.title | escape }}</span><time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%Y.%m.%d' }}</time></a>
+      {% endfor %}
+      {% if paginator.total_pages > 1 %}
+      <nav class="pages" aria-label="文章分页">
+        {% for number in (1..paginator.total_pages) %}
+          <a href="/{% if number != 1 %}page{{ number }}{% endif %}#journal"{% if paginator.page == number %} aria-current="page"{% endif %}>{{ number }}</a>
         {% endfor %}
-    </ol>
-    {% include pagination.html %}
-</section>
+      </nav>
+      {% endif %}
+    </section>
+    <footer class="center">
+      <span class="label">Contact</span>
+      <h2>保持联系</h2>
+      <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      <nav aria-label="更多"><a href="/about">关于我</a><a href="/open-source">开源</a><a href="/bookmark">书签</a><a href="/feed.xml">RSS</a></nav>
+    </footer>
+  </main>
+  <div class="fade" aria-hidden="true"></div>
+  <nav class="dock" aria-label="快捷导航">
+    <a href="#top" aria-label="首页"><svg><use href="#i-House"/></svg></a>
+    <a href="#projects" aria-label="作品"><svg><use href="#i-PanelsTopLeft"/></svg></a>
+    <a href="/blog" aria-label="博客"><svg><use href="#i-BookOpen"/></svg></a>
+    <a href="/resume/" aria-label="简历"><svg><use href="#i-FileText"/></svg></a>
+    <i></i>
+    <a href="{{ site.github_url }}" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg><use href="#i-Github"/></svg></a>
+    <a href="mailto:{{ site.email }}" aria-label="邮件"><svg><use href="#i-Mail"/></svg></a>
+    <i></i>
+    <button id="theme" type="button" aria-label="切换深色"><svg><use href="#i-Sun"/></svg></button>
+  </nav>
+  <dialog aria-labelledby="clip-title">
+    <div class="lightbox">
+      <div class="group-title"><h2 id="clip-title"></h2><button id="close" aria-label="关闭"><svg><use href="#i-X"/></svg></button></div>
+      <video controls playsinline muted loop preload="none"></video>
+      <div class="group-title"><span id="action"></span><a id="launch" target="_blank" rel="noopener noreferrer">在线预览 ↗</a></div>
+    </div>
+  </dialog>
+</body>
+</html>
