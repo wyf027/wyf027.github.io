@@ -1,5 +1,5 @@
 - name: Devframe 元素检查扩展
-  description: 选中页面元素，查看结构，在 Elements 中继续定位。
+  description: 在 Chrome 开发者工具里选取组件，查看选择器、尺寸与样式。
   tags:
     - Chrome DevTools
     - JavaScript
@@ -7,8 +7,9 @@
   preview_url: /projects/devframe-demo/
   source_url: https://github.com/wyf027/personal-lab/tree/main/project/devframe-demo
   demo: devframe
+  revision: 2
   category: 工具
-  action: 放大查看扩展界面
+  action: 在 Devframe 选取进度组件，跳转至 Elements 查看样式
 
 - name: RAG 全流程可视化
   description: 可视化文档切分、检索、重排与答案生成过程。
@@ -92,18 +93,6 @@
   category: 算法
   action: 筛选动态规划题目
 
-- name: 拖拽排序与 FLIP 动画
-  description: 对比原生拖放、FLIP 动画与 Sortable 排序方案。
-  tags:
-    - HTML
-    - JavaScript
-    - TailwindCSS
-  preview_url: https://wyf-drag-sort.vercel.app/
-  source_url: https://github.com/wyf027/personal-lab/tree/main/project/drag-sort
-  demo: drag-sort
-  category: 实验
-  action: 拖动列表重排
-
 - name: Vue 思维导图编辑器
   description: 在线整理思路与节点，体验思维导图编辑界面。
   tags:
@@ -174,7 +163,7 @@
   action: 更换技术栈并生成工作流
 
 - name: 类 WebContainer 浏览器沙箱
-  description: 基于 Nodepod，支持虚拟文件系统、终端与 Node HTTP 服务预览。
+  description: 在浏览器终端中下载 Vite 模板、安装依赖并启动服务，保存代码后预览更新。
   tags:
     - React
     - Nodepod
@@ -182,8 +171,9 @@
   preview_url: https://wyf-nodepod-demo.vercel.app/
   source_url: https://github.com/wyf027/personal-lab/tree/main/project/nodepod-demo
   demo: nodepod
+  revision: 2
   category: 工具
-  action: 拖放工作区面板
+  action: 从终端创建 Vite 项目，编辑 main.js 并保存
 
 - name: HTML 原生文档流式更新
   description: 演示浏览器原生文档流式更新与局部渲染能力。
@@ -197,16 +187,18 @@
   action: 观察订单模块依次更新
 
 - name: LowCode 拖拽式页面搭建
-  description: 通过拖拽布局和配置组件，体验可视化页面搭建。
+  description: 拖入布局框架和图表组件，保存草稿，将页面发布为可分享的链接。
   tags:
     - Vue
     - Vite
     - 低代码
   preview_url: https://wyf-low-code.vercel.app/#/?diy=true
   source_url: https://github.com/wyf027/low-code
+  result_url: /projects/lowcode/
   demo: lowcode
+  revision: 2
   category: 工具
-  action: 切换页面模板
+  action: 用 3 个框架和 6 个组件搭建、保存并发布工作台
 
 - name: JavaScript 设计模式实验室
   description: 通过浏览器示例理解设计原则、策略模式和状态模式。

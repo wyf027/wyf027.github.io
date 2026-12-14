@@ -72,7 +72,7 @@ title: 吴杨帆 · AI 全栈与 Web 前端
         {% for project in site.data.projects %}
         <article data-category="{{ project.category }}">
           <button class="film" type="button" aria-label="放大演示：{{ project.action | escape }}" aria-haspopup="dialog">
-            <video muted playsinline loop preload="none" tabindex="-1" aria-hidden="true" poster="/assets/demos/{{ project.demo }}.jpg" data-src="/assets/demos/{{ project.demo }}.mp4"></video>
+            <video muted playsinline loop preload="none" tabindex="-1" aria-hidden="true" poster="/assets/demos/{{ project.demo }}.jpg{% if project.revision %}?v={{ project.revision }}{% endif %}" data-src="/assets/demos/{{ project.demo }}.mp4{% if project.revision %}?v={{ project.revision }}{% endif %}"></video>
             <span aria-hidden="true"><svg><use href="#i-Expand"/></svg></span>
           </button>
           <div class="copy">
@@ -81,6 +81,7 @@ title: 吴杨帆 · AI 全栈与 Web 前端
             <div class="tags">{% for tag in project.tags %}<span>{{ tag | escape }}</span>{% endfor %}</div>
             <div class="links">
               <a class="visit" href="{{ project.preview_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="在线预览：{{ project.name | escape }}"><svg><use href="#i-Globe"/></svg>在线预览</a>
+              {% if project.result_url %}<a href="{{ project.result_url | escape }}" target="_blank" rel="noopener noreferrer">查看成品 ↗</a>{% endif %}
               {% if project.source_url %}<a href="{{ project.source_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="查看源码：{{ project.name | escape }}"><svg><use href="#i-Github"/></svg>源码</a>{% endif %}
             </div>
           </div>
