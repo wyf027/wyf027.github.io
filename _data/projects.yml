@@ -23,17 +23,18 @@
   category: AI
   action: 运行检索并查看步骤
 
-- name: le-e 终端刷题工作区
-  description: 在终端浏览题库、阅读题面、使用 Micro 编码并测试提交，附安装与登录指南。
+- name: le-e · 在终端里刷 LeetCode
+  description: 在三栏工作区浏览题单、阅读中文题面，用 Micro 编写和测试解法。
   tags:
     - Vue
     - TypeScript
     - TUI
-  preview_url: https://wyf-le-e.vercel.app/
+  preview_url: https://le-e.w027.workers.dev/
   source_url: https://github.com/wyf027/personal-lab/tree/main/project/le-e
   demo: le-e
+  revision: 2
   category: 工具
-  action: 查看终端工作区
+  action: 从题单选题，切换到 Python 3 并查看测试用例
 
 - name: SiteHub 站点管理
   description: 自动同步四个平台的站点，按项目截图浏览、搜索和筛选。
@@ -104,7 +105,7 @@
   category: 工具
   action: 平移与缩放节点
 
-- name: File API 文件识别与预览
+- name: 支持20+文件预览
   description: 演示文件选择、识别与浏览器内预览流程。
   tags:
     - HTML
@@ -162,7 +163,7 @@
   category: AI
   action: 更换技术栈并生成工作流
 
-- name: 类 WebContainer 浏览器沙箱
+- name: 浏览器上的IDE
   description: 在浏览器终端中下载 Vite 模板、安装依赖并启动服务，保存代码后预览更新。
   tags:
     - React
@@ -222,17 +223,6 @@
   demo: react-list
   category: 实验
   action: 点击列表改变顺序
-
-- name: 互动情书展示
-  description: 用网页呈现情书与恋爱故事。
-  tags:
-    - JavaScript
-    - 互动网页
-  preview_url: https://wyf-and-zb.netlify.app/
-  source_url: https://github.com/wyf027/love-story
-  demo: love-story
-  category: 实验
-  action: 打开互动信封
 
 - name: Web3 多钱包连接与账户交互
   description: 演示 Web3 钱包连接与账户交互界面。
