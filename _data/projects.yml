@@ -1,4 +1,4 @@
-- name: Devframe · UI 透视镜
+- name: 自定义Chrome Developer Tool
   description: 在 Chrome 开发者工具里选取组件，查看选择器、尺寸与样式。
   tags:
     - Chrome DevTools
