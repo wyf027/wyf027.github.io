@@ -32,9 +32,9 @@
   preview_url: https://le-e.w027.workers.dev/
   source_url: https://github.com/wyf027/personal-lab/tree/main/project/le-e
   demo: le-e
-  revision: 2
+  revision: 3
   category: 工具
-  action: 从题单选题，切换到 Python 3 并查看测试用例
+  action: 从题单选题，用 Python 3 编写解法并演示执行与提交
 
 - name: SiteHub 站点管理
   description: 自动同步四个平台的站点，按项目截图浏览、搜索和筛选。
