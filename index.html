@@ -1,6 +1,7 @@
 ---
 layout: portfolio
 menu: home
+show_background: false
 title: 吴杨帆 · AI 全栈与 Web 前端
 ---
 <!doctype html>
@@ -9,7 +10,7 @@ title: 吴杨帆 · AI 全栈与 Web 前端
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>{{ page.title }}</title>
-  <meta name="description" content="吴杨帆的个人主页，收录工作经历、开发者工具、AI 应用、算法可视化和技术笔记。">
+  <meta name="description" content="吴杨帆的个人主页，收录开发者工具、AI 应用、算法可视化和技术笔记。">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="/assets/images/favicon.png">
   <link rel="canonical" href="{{ site.url }}{{ page.url | replace:'index.html','' }}">
@@ -31,8 +32,9 @@ title: 吴杨帆 · AI 全栈与 Web 前端
     </header>
     <section id="about">
       <h2>关于我</h2>
-      <p class="intro">我在甄才智能科技开发数字人面试系统和招聘智能体，也是 <a href="/open-source">Vue 3 的开源贡献者</a>。工作之余，我喜欢做<a href="#projects">开发者工具</a>，用动画讲清算法，把踩过的坑写成<a href="/blog">技术笔记</a>。</p>
+      <p class="intro">{% if page.show_background %}我在甄才智能科技开发数字人面试系统和招聘智能体，也是{% else %}我是{% endif %} <a href="/open-source">Vue 3 的开源贡献者</a>。工作之余，我喜欢做<a href="#projects">开发者工具</a>，用动画讲清算法，把踩过的坑写成<a href="/blog">技术笔记</a>。</p>
     </section>
+    {% if page.show_background %}
     <section id="work">
       <div class="group-title"><h2>工作经历</h2><a class="sub" href="/resume/">完整简历 <svg><use href="#i-ArrowUpRight"/></svg></a></div>
       {% for job in site.data.experience %}
@@ -50,6 +52,7 @@ title: 吴杨帆 · AI 全栈与 Web 前端
       <h2>教育背景</h2>
       <div class="school"><span class="monogram"><svg><use href="#i-GraduationCap"/></svg></span><strong>河南农业大学</strong><small>2013.09 — 2017.06</small></div>
     </section>
+    {% endif %}
     <section id="skills">
       <h2>技术栈</h2>
       <div class="chips">{% assign skills = 'TypeScript,React,Vue,Next.js,Node.js,Python,Go,SQL,Redis,Docker,MCP' | split: ',' %}{% for skill in skills %}<span>{{ skill }}</span>{% endfor %}</div>
