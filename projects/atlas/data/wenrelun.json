@@ -1,0 +1,767 @@
+{
+ "title": "温热论",
+ "subtitle": "中医 · 152 张 · 37 段",
+ "source": "https://github.com/wyf027/illustrated-library/tree/0708506b063c2796e73d918c8387cf0532c646f9/project/wenrelun-atlas",
+ "pages": [
+  {
+   "title": "03-00001 · 第1段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00001.png",
+   "caption": "按书里的说法，温热病邪从身体上部侵入，先影响肺，随后也可能传到包护心脏的心包。"
+  },
+  {
+   "title": "03-00002 · 第1段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00002.png",
+   "caption": "书里把肺所主的气归到防护身体表面的“卫”，把心所主的血归到滋养身体内部的“营”。温热病和伤寒都用卫、气、营、血来分辨病情，治法却大不相同。"
+  },
+  {
+   "title": "03-00003 · 第2段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00003.png",
+   "caption": "伤寒的病邪往往先在体表停留一阵，之后才化热进入体内。温热病邪则很快就会化热。"
+  },
+  {
+   "title": "03-00004 · 第2段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00004.png",
+   "caption": "病邪还没传到心包，仍停在肺。按书里的说法，肺所主的气与皮肤和汗毛相连，所以这个阶段仍算在体表。"
+  },
+  {
+   "title": "03-00005 · 第2段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00005.png",
+   "caption": "病邪还在体表时，书里先讲质地轻、药性凉的药。作者用薄荷、牛蒡举例说明怎么处理风邪，用芦根、滑石举例说明怎么处理湿邪。"
+  },
+  {
+   "title": "03-00006 · 第2段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00006.png",
+   "caption": "可以让夹着的风往外散，也可以让夹着的湿往下排。这样一来，风和湿各自与热分开，热就少了助力。"
+  },
+  {
+   "title": "03-00007 · 第3段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00007.png",
+   "caption": "如果风和热缠在一起，就会变得干燥，眼、鼻、口也会发干。书里说，这是风和热一起耗伤水分，让身体上部得不到滋润。"
+  },
+  {
+   "title": "03-00008 · 第3段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00008.png",
+   "caption": "湿和热聚在一起，就像闷住的蒸气往上涌，让眼、鼻、口等部位觉得不通畅。书里把这看作湿浊遮住了身体上部。"
+  },
+  {
+   "title": "03-00009 · 第3段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00009.png",
+   "caption": "这种病看起来有些像伤寒，书里从病情的变化来分辨。伤寒常出现不同的表现，温热病拖得很久也可能仍停在同一处。"
+  },
+  {
+   "title": "03-00010 · 第4段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00010.png",
+   "caption": "前面说过要把风疏散、把湿排出。如果这样处理后病情仍不缓解，书里认为热邪可能正往体内更深的“营分”发展。"
+  },
+  {
+   "title": "03-00011 · 第4段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00011.png",
+   "caption": "书里说，热进了营分会伤到血液。病人会心烦不安，晚上尤其难睡，也可能隐约出现皮肤斑点。作者提出，这时要撤去原先针对气分的药。"
+  },
+  {
+   "title": "03-00012 · 第4段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00012.png",
+   "caption": "书里按热邪的来路选用不同的旧药。风热深入时，作者提到犀角、竹叶。湿热深入时，他提到犀角、花露。这些是凉血、清热方里的例子。"
+  },
+  {
+   "title": "03-00013 · 第4段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00013.png",
+   "caption": "如果病人还烦躁不安、大便不通，书里提到可在原方里加一种叫“金汁”的旧药。"
+  },
+  {
+   "title": "03-00014 · 第4段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00014.png",
+   "caption": "如果病人年纪大，或者平时体质偏寒，书里把前一句的“金汁”换成“人中黄”。作者看重的是尽快让皮肤上的斑显出来。"
+  },
+  {
+   "title": "03-00015 · 第5段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00015.png",
+   "caption": "斑点已经冒出来，热却还没退。书里把这归为胃里的津液耗得太多，提到用味甘、性寒的药，重时举玉女煎为例，轻时举梨皮、甘蔗汁为例。"
+  },
+  {
+   "title": "03-00016 · 第5段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00016.png",
+   "caption": "有些人平时就缺少书里所说的“肾水”。热邪虽然还没到身体下部，这里却已经让人担心。"
+  },
+  {
+   "title": "03-00017 · 第5段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00017.png",
+   "caption": "作者说要先看看舌头。他提到在味甘、性寒的药里配入味咸、性寒的药，先护住还没受影响的地方，因为热邪很容易再往深处走。"
+  },
+  {
+   "title": "03-00018 · 第6段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00018.png",
+   "caption": "如果病邪一直在气分打转，书里认为它或许会在一阵发抖、大量出汗时散出去。作者说要扶助胃气，让汗孔打开，使病邪随汗排出。"
+  },
+  {
+   "title": "03-00019 · 第6段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00019.png",
+   "caption": "病邪随着大汗散去后，书里认为胃气会暂时不足，皮肤可能凉上一天一夜。等气慢慢恢复，身体就会重新暖起来。"
+  },
+  {
+   "title": "03-00020 · 第6段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00020.png",
+   "caption": "发抖、出汗之后，病邪虽然退了，身体也会一时变弱，皮肤逐渐变凉。书里提醒，光凭皮肤凉，还不能判断是气快耗尽的“脱证”。"
+  },
+  {
+   "title": "03-00021 · 第6段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00021.png",
+   "caption": "这时让病人舒服、安静地躺着，等身体慢慢恢复。旁人别慌，也别一遍遍呼叫，以免扰得病人心烦。"
+  },
+  {
+   "title": "03-00022 · 第6段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00022.png",
+   "caption": "两种情形都可能出汗、皮肤凉。书里说，脉软而慢，人虽疲倦却能安静躺着，就不算脱证。脉又急又快，人还烦躁得躺不住，书里称为“气脱”。"
+  },
+  {
+   "title": "03-00023 · 第6段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00023.png",
+   "caption": "有时病邪太强，人的体力又弱，一次发抖出汗还不能好转。书里说，也有人过一两天再发抖、出一次汗，病才缓解。"
+  },
+  {
+   "title": "03-00024 · 第7段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00024.png",
+   "caption": "有时病邪一直停在气分，在书里所说的上焦、中焦、下焦之间停留，没有深入血分。作者认为，这有点像伤寒里的少阳病。"
+  },
+  {
+   "title": "03-00025 · 第7段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00025.png",
+   "caption": "少阳病的治法着重调和表里之间，三焦有湿的治法则着重让湿从上下不同方向散去。书里说要随病情调整，举了杏仁、厚朴、茯苓和温胆汤为例。"
+  },
+  {
+   "title": "03-00026 · 第7段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00026.png",
+   "caption": "只要病邪还在气分，就可能经过一阵发抖、大汗后散去，也可能演变成一阵冷、一阵热的病。"
+  },
+  {
+   "title": "03-00027 · 第8段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00027.png",
+   "caption": "书里用四层来理解病情的深入。先看体表的“卫”，再看“气”。到了更深的“营”以后，才谈“血”。"
+  },
+  {
+   "title": "03-00028 · 第8段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00028.png",
+   "caption": "书里主张按病情深浅处理。卫分可让病邪随汗排出，到气分才清热。进了营分，还可设法把热引回气分，旧药举犀角、玄参、羚羊角为例。到了血分，要防耗血、出血，改用凉血、散瘀的办法，书里举生地、牡丹皮、阿胶、赤芍为例。这些治法的先后和缓急不能搞反。"
+  },
+  {
+   "title": "03-00029 · 第9段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00029.png",
+   "caption": "作者说，苏州一带受湿邪影响的人很多。脸色偏白的人，要留意维持身体温暖的阳气。湿太重会使阳气变弱。用清凉的办法见到六七分效果时，就要收手，免得前功尽弃。"
+  },
+  {
+   "title": "03-00030 · 第9段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00030.png",
+   "caption": "为什么病已经好转大半，就不宜再一味用寒凉的办法呢？"
+  },
+  {
+   "title": "03-00031 · 第9段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00031.png",
+   "caption": "因为湿热去掉时，维持身体温暖的阳气也会随之变弱。"
+  },
+  {
+   "title": "03-00032 · 第9段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00032.png",
+   "caption": "脸色偏苍的人，要留意体内的津液。热退了一些、身体发凉，也别急着当成虚寒来补。就像炉子已经不冒烟，灰里可能还有火星。得仔细看清，再少量用药。"
+  },
+  {
+   "title": "03-00033 · 第9段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00033.png",
+   "caption": "有些常喝酒的人，体内原本就积着较多的湿。从外面来的病邪进入体内，就容易跟原有的湿聚在一起。"
+  },
+  {
+   "title": "03-00034 · 第9段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00034.png",
+   "caption": "按书里的分法，体质偏阳旺的人，湿往往积在胃。偏阴盛的人，湿也常积在脾。湿积的位置不同，后来都可能化热。"
+  },
+  {
+   "title": "03-00035 · 第9段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00035.png",
+   "caption": "书里认为，在热病里补回阴液容易些，着重保住津液和汗。让阳气通畅更难，作者讲的是让小便通畅。这一点和其他杂病的治法有差别。"
+  },
+  {
+   "title": "03-00036 · 第10段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00036.png",
+   "caption": "病邪停在三焦，如果不能从外面散出去，按书里的说法，就会在体内聚结起来。"
+  },
+  {
+   "title": "03-00037 · 第10段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00037.png",
+   "caption": "这种聚结会发生在身体的哪里呢？"
+  },
+  {
+   "title": "03-00038 · 第10段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00038.png",
+   "caption": "书里说，它会聚在属于阳明的胃和肠。"
+  },
+  {
+   "title": "03-00039 · 第10段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00039.png",
+   "caption": "书里说，这种胃肠聚结也会用到让积滞往下排的办法。不能只看到病还在气分，就认定一定不能用这种办法。"
+  },
+  {
+   "title": "03-00040 · 第10段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00040.png",
+   "caption": "伤寒的热邪到了体内，容易耗伤津液，书里说通下要有较强的力量。湿温多是湿邪聚在体内，作者主张通下时轻一些。"
+  },
+  {
+   "title": "03-00041 · 第10段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00041.png",
+   "caption": "书里通过大便的变化来判断病邪还有没有留下。伤寒时，大便变稀软，说明病邪已经散尽，不必再通下。湿温时，大便稀软说明湿还在。等大便转干、成形，才说明湿已去，这时就不能继续攻下了。"
+  },
+  {
+   "title": "03-00042 · 第11段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00042.png",
+   "caption": "胃脘在上腹部的中间。那里可能按着痛，也可能自己发痛，或者堵得发胀。书里认为，这里贴近腹内，可以用性味偏苦、能把积滞疏开的药。"
+  },
+  {
+   "title": "03-00043 · 第11段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00043.png",
+   "caption": "作者说要看舌苔。苔偏黄或浑浊时，书里举小陷胸汤、泻心汤为例，要看具体表现来选。苔白而不干、黄白相间，或苔灰白而人不口渴，就不能随便用苦泄的办法。"
+  },
+  {
+   "title": "03-00044 · 第11段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00044.png",
+   "caption": "有时体表的病邪还没散，里面先堵住了，或是病邪郁住，或是人本来中焦就偏冷。即便胃脘发闷，书里也主张先让停住的气通开，使气机能上达于肺。作者举杏仁、豆蔻、橘皮、桔梗为例，说这些药较轻、略苦微辛，能帮助气机流动。"
+  },
+  {
+   "title": "03-00045 · 第12段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00045.png",
+   "caption": "前面说到舌苔黄或口渴，还得看黄苔是不是真的覆在舌面上。若舌面光滑，书里认为湿热之中还夹着不足，不能照搬前面用苦味药疏泄的办法。"
+  },
+  {
+   "title": "03-00046 · 第12段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00046.png",
+   "caption": "肚脐上方这一大片腹部，如果感觉满、胀或痛，书里认为病邪多已进到体内，体表的表现往往已经消失，即使还有也很少。"
+  },
+  {
+   "title": "03-00047 · 第12段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00047.png",
+   "caption": "作者还要看舌苔的颜色和纹路。舌苔呈深黄、沉香一样的棕色、灰黄、暗黄，或中间有断裂的纹路，都是书里考虑通下的表现。作者举小承气汤为例，也列了槟榔、青皮、枳实、元明粉、生首乌等旧药。"
+  },
+  {
+   "title": "03-00048 · 第12段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00048.png",
+   "caption": "如果没有见到前面那几种舌象，书里主张换个办法。腹部发满可能是湿聚在脾所对应的范围，疼痛可能是寒湿混在一起，发胀也可能是气机堵住了。"
+  },
+  {
+   "title": "03-00049 · 第13段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00049.png",
+   "caption": "舌苔偏黄、并不太厚，看上去仍然滑润。书里认为热还没伤到津液，仍可考虑清热，让病邪向外透散。"
+  },
+  {
+   "title": "03-00050 · 第13段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00050.png",
+   "caption": "舌苔虽然薄，却已经发干。书里认为病邪虽退，津液已经受伤。这时忌用药力太重的药，作者提到用轻一些、味甘而性凉的药。"
+  },
+  {
+   "title": "03-00051 · 第14段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00051.png",
+   "caption": "书里说，热邪深入营分时，舌头会变成深红色。古书把这种颜色叫作“绛”。"
+  },
+  {
+   "title": "03-00052 · 第14段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00052.png",
+   "caption": "舌头刚变深红，还带着黄苔或白苔，书里认为气分的病邪还没散尽，处理时要兼顾体表和较深的营分。"
+  },
+  {
+   "title": "03-00053 · 第14段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00053.png",
+   "caption": "舌头整个呈鲜亮的深红色，书里认为热已影响心包。作者举的旧药有犀角、鲜生地、连翘、郁金和石菖蒲。"
+  },
+  {
+   "title": "03-00054 · 第14段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00054.png",
+   "caption": "如果又拖了几天，或病人平时心气弱又有痰，书里认为外来的热一陷入，里面的气机就容易堵住，人可能失去意识，甚至抽搐。作者说单用菖蒲、郁金已不够，并举牛黄丸、至宝丹为例。"
+  },
+  {
+   "title": "03-00055 · 第15段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00055.png",
+   "caption": "舌头深红，只有中间发干。书里认为是心和胃的热太盛，耗伤了津液，并提到在原方里配黄连、石膏。"
+  },
+  {
+   "title": "03-00056 · 第15段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00056.png",
+   "caption": "人又渴又热，心里烦，舌头中间干，边缘红，中间发黄或发白。书里认为热还在身体上部的气分，已经耗伤津液。作者举凉膈散为例，先让热散开，再看病情怎么变化。"
+  },
+  {
+   "title": "03-00057 · 第15段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00057.png",
+   "caption": "书里提醒，这时候用针对血分的药，可能因药性滋腻、偏重，反而让热更难散开。"
+  },
+  {
+   "title": "03-00058 · 第15段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00058.png",
+   "caption": "深红的舌头看着像干，接触时却还有湿润感。书里认为这时津液已经不足，湿热还在蒸腾，可能变成浊痰，影响心包。"
+  },
+  {
+   "title": "03-00059 · 第16段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00059.png",
+   "caption": "热到了营分和血分，又遇上胸口原有的旧伤瘀血，舌头可能变成暗紫色，接触时却湿润。书里举琥珀、丹参、桃仁、牡丹皮为散瘀的例子。"
+  },
+  {
+   "title": "03-00060 · 第16段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00060.png",
+   "caption": "如果瘀血和热纠缠在一起，阻住身体正常的气机，书里说，人可能变得异常烦乱，言行也可能失去平常的控制。"
+  },
+  {
+   "title": "03-00061 · 第16段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00061.png",
+   "caption": "舌头发紫而且肿大，书里把这种表现归为饮酒带来的毒热上冲，影响了心。"
+  },
+  {
+   "title": "03-00062 · 第16段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00062.png",
+   "caption": "舌头发紫，又干又暗。书里认为这是肝和肾的病变显到了舌头上，属于难治的情况。"
+  },
+  {
+   "title": "03-00063 · 第17段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00063.png",
+   "caption": "舌头深红，上面黏着一层浑浊的东西，看着像舌苔，又不完全是。书里认为体内夹着浊气，提到用有香气的药尽快让它散去。"
+  },
+  {
+   "title": "03-00064 · 第17段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00064.png",
+   "caption": "舌头深红，想伸出来，却顶着牙齿，一时伸不动。书里认为痰堵在舌根，还夹着所谓的“内风”。"
+  },
+  {
+   "title": "03-00065 · 第17段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00065.png",
+   "caption": "舌头深红，表面还很光亮。书里认为这是胃里的津液严重不足，提到赶快用味甘、性凉而能滋润的药。"
+  },
+  {
+   "title": "03-00066 · 第17段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00066.png",
+   "caption": "舌头深红，又很干。书里认为热伤到了营分，这时最要紧的是清热、凉血。"
+  },
+  {
+   "title": "03-00067 · 第17段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00067.png",
+   "caption": "深红舌上有零碎的黄白小点，书里认为可能出现古书所说的“疳”。如果出现的是较大的红点，作者认为毒热影响了心，并举黄连、金汁为例。"
+  },
+  {
+   "title": "03-00068 · 第17段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00068.png",
+   "caption": "舌头虽然深红，颜色却暗淡，舌面干枯，舌体也显得萎缩。书里认为肾阴快耗尽了，举阿胶、鸡蛋黄、地黄、天冬为例，并特别担心耽搁后病情更重。"
+  },
+  {
+   "title": "03-00069 · 第18段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00069.png",
+   "caption": "如果只有舌头中间深红发干，书里认为胃热已经伤到心营，提出清胃时也要顾到清心。干红若一路蔓延到舌尖，就表明津液更少、热更重。"
+  },
+  {
+   "title": "03-00070 · 第18段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00070.png",
+   "caption": "如果只有舌尖深红、干燥，书里认为是心火向上，举导赤散为把热往下引的例子。"
+  },
+  {
+   "title": "03-00071 · 第19段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00071.png",
+   "caption": "舌苔白、厚，还很干。书里说这是胃里干燥，胃气也受了伤，提到在滋润的药里加甘草，希望借它的甘味留住津液。"
+  },
+  {
+   "title": "03-00072 · 第19段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00072.png",
+   "caption": "舌苔又白又薄，书里把它看作外来的风寒，认为宜让风寒从体表散出去。"
+  },
+  {
+   "title": "03-00073 · 第19段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00073.png",
+   "caption": "舌苔白而薄，还发干。书里认为肺所需的津液受了伤，举麦冬、花露和芦根汁为例，取的是这些药比较轻清、适合照顾身体上部的意思。"
+  },
+  {
+   "title": "03-00074 · 第19段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00074.png",
+   "caption": "舌苔看着白，下面的舌头却是深红色。书里认为湿把热闷在了里面，先让湿和热散开，以免舌头进一步发干。"
+  },
+  {
+   "title": "03-00075 · 第19段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00075.png",
+   "caption": "书里说，这种情况先别急。等闷在里面的病邪从内向外散开，舌头就会慢慢变润。"
+  },
+  {
+   "title": "03-00076 · 第19段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00076.png",
+   "caption": "刚生病舌头就干了，但人还清醒。书里说，这时要及时照顾身体的元气，同时让病邪能向外散。"
+  },
+  {
+   "title": "03-00077 · 第19段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00077.png",
+   "caption": "如果人已经昏迷，书里认为体内可供支撑的力量大为耗损，把这种情形列为极难救治的情况。"
+  },
+  {
+   "title": "03-00078 · 第20段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00078.png",
+   "caption": "不管舌苔是什么颜色，舌面长出尖尖的小突起，书里都归为身体上部热得很重。作者记载用蘸凉薄荷水的青布擦拭来观察。擦后能退下去，病情较轻。很快又长出来，就较危险。"
+  },
+  {
+   "title": "03-00079 · 第21段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00079.png",
+   "caption": "舌苔不干，病人自己却觉得闷得厉害。书里认为是脾所对应的湿太重。如果舌头还有伤痕或血迹，要先问是不是曾经抓挠过。"
+  },
+  {
+   "title": "03-00080 · 第21段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00080.png",
+   "caption": "不能只看到一点血就认定津液枯了。书里说，结合前面的湿润舌苔来看，仍可按湿重来考虑。"
+  },
+  {
+   "title": "03-00081 · 第21段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00081.png",
+   "caption": "人神情清醒，舌头却肿得伸不出口。书里认为脾湿和胃热郁在一起，引起了所谓的“内风”，病势随之到了口中。"
+  },
+  {
+   "title": "03-00082 · 第21段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00082.png",
+   "caption": "针对上一句说的舌头肿大，书里记载把磨细的大黄加入原先选好的方子，认为这样舌头的肿胀会减轻。"
+  },
+  {
+   "title": "03-00083 · 第22段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00083.png",
+   "caption": "舌苔又白又黏，吐出的唾液浑浊而稠，嘴里还发甜。书里把这叫作“脾瘅”，认为湿热和吃进去的谷食聚在一起，积得太多，就往上涌到嘴里。"
+  },
+  {
+   "title": "03-00084 · 第22段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00084.png",
+   "caption": "书里举佩兰为例，当时也叫省头草。作者取它的香气和辛散的特点，希望把积着的湿散开。"
+  },
+  {
+   "title": "03-00085 · 第22段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00085.png",
+   "caption": "舌苔看起来像结了一层碱霜。书里认为胃里原先就有积滞，又把浊气闷在里面。作者提出尽快疏通，以免堵住身体中部，让病邪无法从书里说的“膜原”散出去。"
+  },
+  {
+   "title": "03-00086 · 第23段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00086.png",
+   "caption": "舌头上没有舌苔，却隐约像蒙着一层烟灰。如果人不口渴，手脚又凉，书里认为病情里还夹着寒的一面。"
+  },
+  {
+   "title": "03-00087 · 第23段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00087.png",
+   "caption": "如果人发渴、发热、心烦，书里认为这种舌象可能跟平时胃就偏干有关，不宜一味用攻下的办法。"
+  },
+  {
+   "title": "03-00088 · 第23段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00088.png",
+   "caption": "同样的舌象，干和润要分开看。舌面发干时，书里讲用味甘、性凉的药来护胃。舌面湿润时，讲用味甘、性温的药来扶助脾胃。"
+  },
+  {
+   "title": "03-00089 · 第23段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00089.png",
+   "caption": "为什么舌头看起来相似，处理时却要分干和润呢？"
+  },
+  {
+   "title": "03-00090 · 第23段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00090.png",
+   "caption": "书里认为，舌头表面显出这种颜色时，体内却未必真的有积滞。"
+  },
+  {
+   "title": "03-00091 · 第24段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00091.png",
+   "caption": "舌头发黑，表面却滑润。书里用水压住火来比喻体内的寒，认为这是偏寒的表现，提到用温法。"
+  },
+  {
+   "title": "03-00092 · 第24段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00092.png",
+   "caption": "如果舌头看起来还短缩，伸不出来，书里认为肾气已严重衰竭，把这种情形看作难治。"
+  },
+  {
+   "title": "03-00093 · 第24段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00093.png",
+   "caption": "这类重症，书里提到加人参、五味子来设法挽救，作者对能否好转仍很谨慎。"
+  },
+  {
+   "title": "03-00094 · 第24段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00094.png",
+   "caption": "舌头发黑而且干燥。书里认为津液快干了，热又很盛，主张尽快清心火，同时顾护肾阴。"
+  },
+  {
+   "title": "03-00095 · 第24段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00095.png",
+   "caption": "舌头很干，中间还积了厚苔。书里认为脾胃干燥，津液已经耗得很重，提到用味咸、苦的药，让积滞往下排。"
+  },
+  {
+   "title": "03-00096 · 第25段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00096.png",
+   "caption": "舌头淡红得几乎没有血色，或者舌面发干、颜色没有光泽。书里认为胃里的津液受了伤，气机也不能正常化生津液。"
+  },
+  {
+   "title": "03-00097 · 第25段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00097.png",
+   "caption": "接着前面说的舌淡、舌干，书里举炙甘草汤为例，并提醒避开寒凉药。"
+  },
+  {
+   "title": "03-00098 · 第26段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00098.png",
+   "caption": "舌苔白得像粉，又滑润，舌头四周却是紫红色。书里认为这是温疫才进入所谓的“膜原”，还没到胃里，主张趁早疏解，以免病势深入后变得危险。"
+  },
+  {
+   "title": "03-00099 · 第26段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00099.png",
+   "caption": "书里提醒，遇到刚才那种白苔、紫红舌边的表现，要特别留意，因为作者把它看作病情可能加重的信号。"
+  },
+  {
+   "title": "03-00100 · 第27段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00100.png",
+   "caption": "皮肤刚出现斑疹时，书里记载用捻成细条的纸引火照看，仔细查胸口、后背和两侧肋部。"
+  },
+  {
+   "title": "03-00101 · 第27段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00101.png",
+   "caption": "书里把皮肤上较大的点叫作“斑”，把隐约像一小团云、或碎碎小粒一样的皮疹叫作“疹”。"
+  },
+  {
+   "title": "03-00102 · 第27段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00102.png",
+   "caption": "书里认为，斑疹能发出来较好，太多又不妙。古医书把红斑归为胃有热，紫斑归为热极重，黑斑看作胃受重伤。但作者强调，还要结合其他表现才能判断。"
+  },
+  {
+   "title": "03-00103 · 第28段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00103.png",
+   "caption": "春夏交接时，湿病常发疹，书里提醒要分清颜色。疹色淡红、手脚偏凉、嘴不太渴，脉也不又大又快时，作者把它看作与身体虚弱或偏寒有关的斑。"
+  },
+  {
+   "title": "03-00104 · 第28段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00104.png",
+   "caption": "有时胸口只露几处斑点，脸红而脚冷，也可能腹泻带着没消化的食物。书里的解释是寒偏重，把阳气逼到了上部，因此从温法考虑。"
+  },
+  {
+   "title": "03-00105 · 第29段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00105.png",
+   "caption": "同样是紫色斑点，书里把较小的归为心包有热，把较大的归为胃里有热。"
+  },
+  {
+   "title": "03-00106 · 第29段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00106.png",
+   "caption": "书里把又黑又亮的斑看作热毒很重、极难救治的表现。如果病人的气血还充足，作者仍认为有救治的余地。"
+  },
+  {
+   "title": "03-00107 · 第29段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00107.png",
+   "caption": "斑点发黑、暗沉而没有光泽，作者把它判断为会致死的重症。"
+  },
+  {
+   "title": "03-00108 · 第29段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00108.png",
+   "caption": "斑心隐约发黑，四周却发红，书里认为是热闷伏在里面。作者提到用较强的清凉法让热向外散，有的斑能转红，病情也还有转机。"
+  },
+  {
+   "title": "03-00109 · 第29段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00109.png",
+   "caption": "大斑和小疹一起出现时，书里认为病邪不只停在一个层次，要按各自所在的层次来疏散。"
+  },
+  {
+   "title": "03-00110 · 第29段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00110.png",
+   "caption": "按书里的归类，大斑多与血分有关，小疹与气分有关的也不少。"
+  },
+  {
+   "title": "03-00111 · 第29段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00111.png",
+   "caption": "书里把斑疹看作病邪显到体表。出斑疹后人还清醒，说明里外较为平和。如果人反而昏迷，作者认为可能是身体撑不住、病邪深入，也可能是胃里的津液已经耗竭。"
+  },
+  {
+   "title": "03-00112 · 第30段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00112.png",
+   "caption": "还有一种白色小疹粒，像细小的水晶。书里认为湿热伤到了肺，病邪虽有外出的表现，气和津液却已亏损，因此提到用味甘的药补养。"
+  },
+  {
+   "title": "03-00113 · 第30段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00113.png",
+   "caption": "如果病还没拖久，气和津液也还没受重伤，书里认为是湿闷在体表、汗没有透出。作者主张从有病邪的气分着手。"
+  },
+  {
+   "title": "03-00114 · 第30段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00114.png",
+   "caption": "如果这些小疹粒白得像枯骨，书里认为气和津液已经耗尽，把它列为危险的表现。"
+  },
+  {
+   "title": "03-00115 · 第31段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00115.png",
+   "caption": "观察温热病时，书里提醒，看过舌头之后，还要看看牙齿。"
+  },
+  {
+   "title": "03-00116 · 第31段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00116.png",
+   "caption": "按书里的说法，牙齿反映肾的情况，牙龈则跟胃的经络相连。"
+  },
+  {
+   "title": "03-00117 · 第31段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00117.png",
+   "caption": "书里认为，热邪会耗伤胃或肾的津液，两处经络的血也都通到齿龈一带。病重时伤到血，可能在牙齿上结成瓣状的沉积。"
+  },
+  {
+   "title": "03-00118 · 第31段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00118.png",
+   "caption": "书里把齿边的血结分成两种。偏紫、像干漆的叫“阳血”，偏黄、像发酵豆瓣的叫“阴血”。"
+  },
+  {
+   "title": "03-00119 · 第31段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00119.png",
+   "caption": "见到前面说的紫色血结时，书里着重护胃。见到偏黄的血结，则着重顾护肾。"
+  },
+  {
+   "title": "03-00120 · 第31段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00120.png",
+   "caption": "齿边的血结像豆瓣色，书里把它看作偏险的表现。如果其他表现还没有朝危险的方向变，作者认为仍有救治的余地，否则就更难治。"
+  },
+  {
+   "title": "03-00121 · 第31段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00121.png",
+   "caption": "为什么齿边出现豆瓣色的血结，会让书里特别担心呢？"
+  },
+  {
+   "title": "03-00122 · 第31段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00122.png",
+   "caption": "按书里的解释，这是身体下部的阴液耗竭，原本受它制约的阳气又向上逆冲。"
+  },
+  {
+   "title": "03-00123 · 第32段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00123.png",
+   "caption": "牙齿又亮又干，像光滑的石头。书里认为，这表示胃热很重。"
+  },
+  {
+   "title": "03-00124 · 第32段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00124.png",
+   "caption": "如果人怕冷又不出汗，书里认为体表受邪的表现较重，提出用辛凉的办法让体表疏开，使汗能出来。"
+  },
+  {
+   "title": "03-00125 · 第32段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00125.png",
+   "caption": "牙齿的颜色如果像干枯的骨头，书里认为肾的津液已经枯竭，把这种情形列为难治。"
+  },
+  {
+   "title": "03-00126 · 第32段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00126.png",
+   "caption": "如果牙齿只有上半截还润，书里认为津液上不来、心火上冲。作者主张赶快清心火、保津液，等发干的部分重新变润，才算好转。"
+  },
+  {
+   "title": "03-00127 · 第33段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00127.png",
+   "caption": "书里把反复磨牙看作湿热引动了“内风”，可能和抽搐有关。若只是咬紧牙，作者认为也可能是胃里的热循经影响到牙齿。"
+  },
+  {
+   "title": "03-00128 · 第33段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00128.png",
+   "caption": "如果人咬着牙，脉和其他表现却都很弱，书里认为胃已经虚弱，吃进去的东西不能充分滋养身体，也可能因此咬牙。"
+  },
+  {
+   "title": "03-00129 · 第33段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00129.png",
+   "caption": "为什么人已经这么虚弱，反而也会把牙咬紧呢？"
+  },
+  {
+   "title": "03-00130 · 第33段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00130.png",
+   "caption": "作者认为，里面虚弱时，人反而会寻求一点紧实感，所以也可能出现咬紧牙的样子。"
+  },
+  {
+   "title": "03-00131 · 第33段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00131.png",
+   "caption": "舌头没缩回去，却发硬，牙关也咬得很紧。书里认为，可能是风痰阻住，也可能是抽搐将要发作。作者还记载用酸物擦拭的旧法，并用五行里“木能疏泄土”解释。"
+  },
+  {
+   "title": "03-00132 · 第34段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00132.png",
+   "caption": "牙垢厚灰，像灰色的糕屑。书里认为胃气太弱、津液已经耗竭，湿浊占了上风，把这种情况列为死亡风险很高的重症。"
+  },
+  {
+   "title": "03-00133 · 第34段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00133.png",
+   "caption": "刚生病时，牙缝流出清稀的血。书里根据疼不疼来判断。有痛感，归为胃火上冲。没有痛感，则归为作者所说的“龙火”在体内烧灼。"
+  },
+  {
+   "title": "03-00134 · 第34段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00134.png",
+   "caption": "牙齿干焦、又没有垢，书里把它列为致死的重症。如果仍有牙垢，作者认为是肾热、胃的津液受伤，提到轻微通下，或用玉女煎清胃、顾护肾。"
+  },
+  {
+   "title": "03-00135 · 第35段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00135.png",
+   "caption": "书里说，女性得温热病时，大体和男性一样，也要多留意怀孕、产后，以及月经刚来或刚停这几个时候。"
+  },
+  {
+   "title": "03-00136 · 第35段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00136.png",
+   "caption": "古人在孕期遇到这种病，常以四物汤为基础随情况调整，重在保护胎儿。书里还记了井底泥、浸凉的蓝布覆腹这些旧法，说明当时想减轻热对胎儿的影响，也要看病邪能从哪里疏解。"
+  },
+  {
+   "title": "03-00137 · 第35段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00137.png",
+   "caption": "如果那些偏滋腻的养血药不起作用，书里提醒要重新看病情，别照搬一套固定方法。"
+  },
+  {
+   "title": "03-00138 · 第35段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00138.png",
+   "caption": "书里强调，每一步都要顾护胎儿和孕妇的身体，担心身体一受损，病邪就会趁机深入。"
+  },
+  {
+   "title": "03-00139 · 第36段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00139.png",
+   "caption": "谈到产后，古方书提醒慎用味苦、性寒的药，因为生产已经耗伤了阴液，担心再伤一次。"
+  },
+  {
+   "title": "03-00140 · 第36段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00140.png",
+   "caption": "不过也要看病邪能不能从身体的上部或中部疏解。如果确实适合，书里认为可以按眼前的表现少量使用这类药。"
+  },
+  {
+   "title": "03-00141 · 第36段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00141.png",
+   "caption": "书里说，要避免伤到身体下部。产后身体本来偏虚，要按照体弱的人又受了病邪来考虑。"
+  },
+  {
+   "title": "03-00142 · 第36段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00142.png",
+   "caption": "总的说来，已经过盛的别再补，已经虚弱的别再攻，以免让两边的失衡更重。"
+  },
+  {
+   "title": "03-00143 · 第36段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00143.png",
+   "caption": "书里认为，产后气血变化很大，身体有些部位比平时虚弱。病邪容易趁虚往里走，若进到原本就弱的地方，病就更难处理。"
+  },
+  {
+   "title": "03-00144 · 第37段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00144.png",
+   "caption": "月经刚来或刚停时，书里担心病邪会深入所谓的“血室”，也就是古人所说经血运行所涉及的部位。作者说，少阳伤寒的相关篇章已有详细讨论。"
+  },
+  {
+   "title": "03-00145 · 第37段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00145.png",
+   "caption": "这类温热病的脉跳得急快，跟通常的伤寒不同。张仲景用小柴胡汤疏出陷在里面的热，配人参、大枣扶助胃气。书里把它和冲脉归于阳明的说法联系起来，认为这样兼顾了体虚。"
+  },
+  {
+   "title": "03-00146 · 第37段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00146.png",
+   "caption": "如果热邪已经深入并和血结在一起，书里提到陶氏改的小柴胡汤。这个旧方去掉人参、大枣，另列生地、桃仁、山楂肉、牡丹皮或犀角等药。"
+  },
+  {
+   "title": "03-00147 · 第37段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00147.png",
+   "caption": "如果这一经的血结本来就重，小腹会又满又痛。书里记了轻时针刺期门的旧法，较重时改小柴胡汤，去掉甘味药，加入延胡索、当归尾和桃仁。作者还用肉桂心举例说明夹寒的情况，用香附、陈皮、枳壳举例说明气机堵住的情况。"
+  },
+  {
+   "title": "03-00148 · 第37段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00148.png",
+   "caption": "热进了“血室”时，书里说人常会说胡话，举止也可能异常。作者提醒，要和古书所说的阳明胃里积滞壅热分清。"
+  },
+  {
+   "title": "03-00149 · 第37段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00149.png",
+   "caption": "按书里的区分，有血结时，人会觉得身体沉重，动作不便。阳明胃实的人相对还能比较轻快地转身或活动。"
+  },
+  {
+   "title": "03-00150 · 第37段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00150.png",
+   "caption": "为什么同样可能神志不清，身体的轻重和活动却有这样的差别呢？"
+  },
+  {
+   "title": "03-00151 · 第37段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00151.png",
+   "caption": "书里的解释是，血结偏于沉重，堵住了经络，两侧气机不通，连胸背也会发紧、活动不便。作者因此主张疏通经络。拖久后如果病势上冲到心包，胸口会痛，陶氏把这种情形叫作“血结胸”。"
+  },
+  {
+   "title": "03-00152 · 第37段",
+   "src": "https://media.githubusercontent.com/media/wyf027/leetcode-solu/2170131e6ea74f9731ca867029162272141640c2/project/wenrelun-atlas/%E6%8F%92%E7%94%BB/03-00152.png",
+   "caption": "王海藏在桂枝红花汤里加了海蛤、桃仁，想让病邪从身体表里、上下各处一起疏解。作者觉得这个方子的安排很巧，便记下来供学医的人参考。"
+  }
+ ]
+}

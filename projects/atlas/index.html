@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>图册索引 · 吴杨帆</title>
-  <meta name="description" content="在线翻阅古典与科幻插画图册，按书名、作者或类型查找。">
-  <link rel="stylesheet" href="library.css">
-  <script src="library.js" defer></script>
+  <meta name="description" content="在线翻阅古典、科幻、中医、历史与心理学图册，按书名、作者或类型查找。">
+  <link rel="stylesheet" href="library.css?v=2">
+  <script src="library.js?v=2" defer></script>
 </head>
 <body>
   <header>
@@ -26,6 +26,9 @@
         <button aria-pressed="true" value="">全部</button>
         <button aria-pressed="false" value="古典">古典</button>
         <button aria-pressed="false" value="科幻">科幻</button>
+        <button aria-pressed="false" value="中医">中医</button>
+        <button aria-pressed="false" value="历史">历史</button>
+        <button aria-pressed="false" value="心理">心理</button>
       </div>
       <output></output>
     </div>
@@ -45,6 +48,21 @@
         <h2>山海经</h2>
         <p>古典 · 18卷</p>
       </a>
+      <a class="book" data-group="中医" href="reader.html?book=shanghan">
+        <img src="covers/shanghan.webp" alt="" loading="lazy">
+        <h2>伤寒论</h2>
+        <p>中医 · 1761 张 · 逐句图册</p>
+      </a>
+      <a class="book" data-group="历史" href="reader.html?book=origins">
+        <img src="covers/origins.webp" alt="" loading="lazy">
+        <h2>中国现代国家的起源</h2>
+        <p>历史 · 292 张 · 插画选页</p>
+      </a>
+      <a class="book" data-group="心理" href="reader.html?book=berk-child">
+        <img src="covers/berk-child.webp" alt="" loading="lazy">
+        <h2>伯克毕生发展心理学 · 从0岁到青少年</h2>
+        <p>心理 · 537 张 · 插画选页</p>
+      </a>
       <a class="book" data-group="古典" href="https://wyf-daodejing-atlas.vercel.app/">
         <img src="covers/daodejing.webp" alt="">
         <h2>道德经</h2>
@@ -59,6 +77,21 @@
         <img src="covers/shijing.webp" alt="">
         <h2>诗经</h2>
         <p>古典 · 305首</p>
+      </a>
+      <a class="book" data-group="中医" href="reader.html?book=nanjing">
+        <img src="covers/nanjing.webp" alt="" loading="lazy">
+        <h2>难经</h2>
+        <p>中医 · 77 张 · 阶段图册</p>
+      </a>
+      <a class="book" data-group="历史" href="reader.html?book=power">
+        <img src="covers/power.webp" alt="" loading="lazy">
+        <h2>权力的毛细管作用</h2>
+        <p>历史 · 116 张 · 插画选页</p>
+      </a>
+      <a class="book" data-group="心理" href="reader.html?book=berk-adult">
+        <img src="covers/berk-adult.webp" alt="" loading="lazy">
+        <h2>伯克毕生发展心理学 · 从青年到老年</h2>
+        <p>心理 · 284 张 · 插画选页</p>
       </a>
       <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/journey-to-the-center.html">
         <img src="covers/journey-to-the-center.webp" alt="" loading="lazy">
@@ -75,6 +108,21 @@
         <h2>弗兰肯斯坦</h2>
         <p>科幻 · 玛丽·雪莱</p>
       </a>
+      <a class="book" data-group="中医" href="reader.html?book=tuina">
+        <img src="covers/tuina.webp" alt="" loading="lazy">
+        <h2>推拿手法学</h2>
+        <p>中医 · 4697 张 · 逐句图册</p>
+      </a>
+      <a class="book" data-group="历史" href="reader.html?book=china">
+        <img src="covers/china.webp" alt="" loading="lazy">
+        <h2>何为中国？</h2>
+        <p>历史 · 44 张 · 插画选页</p>
+      </a>
+      <a class="book" data-group="中医" href="reader.html?book=wenrelun">
+        <img src="covers/wenrelun.webp" alt="" loading="lazy">
+        <h2>温热论</h2>
+        <p>中医 · 152 张 · 37 段</p>
+      </a>
       <a class="book" data-group="古典" href="https://wyf-classic-atlas.vercel.app/lunyu-atlas.html">
         <img src="covers/lunyu.webp" alt="" loading="lazy">
         <h2>论语</h2>
@@ -89,6 +137,21 @@
         <img src="covers/caigentan.webp" alt="" loading="lazy">
         <h2>菜根谭</h2>
         <p>古典 · 363则</p>
+      </a>
+      <a class="book" data-group="历史" href="reader.html?book=qing">
+        <img src="covers/qing.webp" alt="" loading="lazy">
+        <h2>清代学术概论</h2>
+        <p>历史 · 3 张 · 插画选页</p>
+      </a>
+      <a class="book" data-group="中医" href="reader.html?book=zhenjiu">
+        <img src="covers/zhenjiu.webp" alt="" loading="lazy">
+        <h2>针灸甲乙经</h2>
+        <p>中医 · 232 张 · 阶段图册</p>
+      </a>
+      <a class="book" data-group="历史" href="reader.html?book=fujian">
+        <img src="covers/fujian.webp" alt="" loading="lazy">
+        <h2>明清福建家族组织与社会变迁</h2>
+        <p>历史 · 47 张 · 插画选页</p>
       </a>
       <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/the-war-of-the-worlds.html">
         <img src="covers/the-war-of-the-worlds.webp" alt="" loading="lazy">
@@ -121,6 +184,7 @@
   <footer>
     <a href="https://wyf-classic-atlas.vercel.app/">古典图册原站 ↗</a>
     <a href="https://wyf-classic-sci-fi-atlas.vercel.app/">科幻图册原站 ↗</a>
+    <a href="https://github.com/wyf027/illustrated-library/tree/55ebc0319bd42780aa2ae7be297b8d0c81aa4b53/project/ocean-curiosity">海洋好奇课 · 10 集视频 ↗</a>
     <a href="https://github.com/wyf027/illustrated-library/tree/main/project">图册源码 ↗</a>
   </footer>
 </body>

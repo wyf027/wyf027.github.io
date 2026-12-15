@@ -63,17 +63,18 @@
   action: 在本机工作台体验模拟任务
 
 - name: 图册索引
-  description: 从《庄子》到《海底两万里》，按书名或类别查找并阅读 17 本插画图册。
+  description: 按书名或类别查找 29 本图册，涵盖古典、科幻、中医、历史和心理学。
   tags:
-    - 古典文学
-    - 科幻小说
     - 插画
+    - 目录检索
+    - 在线阅读
   preview_url: /projects/atlas/
   source_url: https://github.com/wyf027/illustrated-library/tree/main/project
   index_label: 图册索引
   demo: atlas
+  revision: 2
   category: 阅读
-  action: 筛选科幻图册，搜索书名并打开阅读页
+  action: 筛选中医图册，搜索《伤寒论》并用目录跳转至第 366 页
 
 - name: 代码列表 · 算法书架
   description: 按题号、题名或专题查找题解笔记、演示源码和视频，也可浏览项目列表。

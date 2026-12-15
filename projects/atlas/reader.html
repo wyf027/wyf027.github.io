@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>在线阅读 · 图册索引</title>
+  <link rel="stylesheet" href="reader.css">
+  <script src="reader.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="./">← 返回图册索引</a>
+    <span lang="en">Illustrated Library</span>
+  </header>
+  <p id="status" role="status">正在打开图册…</p>
+  <noscript>请启用 JavaScript 后重新打开图册。</noscript>
+  <main hidden>
+    <div class="book">
+      <div>
+        <h1 id="title"></h1>
+        <p id="subtitle"></p>
+      </div>
+      <a id="source" hidden target="_blank" rel="noopener noreferrer">查看来源 ↗</a>
+    </div>
+    <nav aria-label="图册翻页">
+      <button id="browse" aria-haspopup="dialog">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4h1m4 0h11M2 10h1m4 0h11M2 16h1m4 0h11"/></svg>目录
+      </button>
+      <div class="pages">
+        <button id="prev" aria-label="上一页" title="上一页（←）">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12 4-6 6 6 6"/></svg>
+        </button>
+        <output id="number" aria-label="当前页码"></output>
+        <button id="next" aria-label="下一页" title="下一页（→）">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 4 6 6-6 6"/></svg>
+        </button>
+      </div>
+      <button id="zoom" aria-haspopup="dialog" disabled>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m12.5 12.5 5.5 5.5M5.5 8h5M8 5.5v5"/></svg>放大
+      </button>
+    </nav>
+    <progress aria-label="阅读进度"></progress>
+    <figure>
+      <div class="stage">
+        <button id="picture" aria-label="放大当前插图" aria-haspopup="dialog" hidden></button>
+        <p id="loading" role="status">正在加载插图…</p>
+        <div id="problem" hidden>
+          <p role="alert">图片暂时无法加载，请重试或翻到下一页。</p>
+          <button id="retry">重新加载</button>
+          <a id="original" target="_blank" rel="noopener noreferrer">打开原图 ↗</a>
+        </div>
+      </div>
+      <figcaption>
+        <h2 id="pageTitle"></h2>
+        <p id="caption"></p>
+      </figcaption>
+    </figure>
+  </main>
+  <dialog id="catalog" aria-labelledby="catalogTitle">
+    <div class="row">
+      <h2 id="catalogTitle">目录</h2>
+      <button data-close aria-label="关闭目录">×</button>
+    </div>
+    <input type="search" id="search" placeholder="搜索页码、标题或配文" aria-label="搜索页码、标题或配文">
+    <div id="list"></div>
+    <p id="empty" hidden>没有匹配的页面，换个关键词试试。</p>
+  </dialog>
+  <dialog id="viewer" aria-label="放大插图">
+    <div class="row">
+      <a id="full" target="_blank" rel="noopener noreferrer">打开原图 ↗</a>
+      <button data-close aria-label="关闭大图">×</button>
+    </div>
+    <div id="canvas" tabindex="0" aria-label="滚动查看插图"></div>
+  </dialog>
+</body>
+</html>
