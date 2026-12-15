@@ -79,6 +79,10 @@ details p {margin:8px 0 0 52px; font-size:14px; color:var(--muted)}
 .label {font-size:14px; padding:5px 12px; border-radius:9px}
 .center h2 {font-size:38px; margin:12px 0 6px; letter-spacing:-.05em}
 .center p {color:var(--muted)}
+.project-indexes {display:flex; justify-content:center; gap:clamp(6px,2vw,12px); margin:-12px 0 26px}
+.project-indexes a {display:inline-flex; align-items:center; gap:3px; padding:9px clamp(6px,2vw,14px); border:1px solid var(--line); border-radius:10px; font-size:13px; font-weight:500}
+.project-indexes svg:not([width]) {width:14px; height:14px; color:var(--muted)}
+.project-indexes a:hover {background:var(--tag)}
 .filters {margin-bottom:14px}
 .options {gap:2px}
 .options button,.pages a {font-size:13px; padding:6px 10px; color:var(--muted); border-radius:8px}
