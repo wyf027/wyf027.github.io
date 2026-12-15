@@ -1,4 +1,4 @@
-- name: Devframe 元素检查扩展
+- name: Devframe · UI 透视镜
   description: 在 Chrome 开发者工具里选取组件，查看选择器、尺寸与样式。
   tags:
     - Chrome DevTools
@@ -93,17 +93,6 @@
   demo: cp-zh
   category: 算法
   action: 筛选动态规划题目
-
-- name: Vue 思维导图编辑器
-  description: 在线整理思路与节点，体验思维导图编辑界面。
-  tags:
-    - Vue
-    - Vite
-    - 思维导图
-  preview_url: https://vite-vue3-kohl.vercel.app/
-  demo: mindmap
-  category: 工具
-  action: 平移与缩放节点
 
 - name: 支持20+文件预览
   description: 演示文件选择、识别与浏览器内预览流程。
