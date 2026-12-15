@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>图册索引 · 吴杨帆</title>
+  <meta name="description" content="在线翻阅古典与科幻插画图册，按书名、作者或类型查找。">
+  <link rel="stylesheet" href="library.css">
+  <script src="library.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="/#projects">← 返回作品集</a>
+    <span lang="en">Illustrated Library</span>
+  </header>
+  <main>
+    <div class="masthead">
+      <h1><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 11Q13 8 6 8v17q7 0 12 3 5-3 12-3V8q-7 0-12 3v17M10 12v9m4-8v9m8-9v9m4-10v9"/></svg>图册索引</h1>
+      <label hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" placeholder="搜索书名或作者" aria-label="搜索书名或作者">
+      </label>
+    </div>
+    <div class="toolbar" hidden>
+      <div role="group" aria-label="图册分类">
+        <button aria-pressed="true" value="">全部</button>
+        <button aria-pressed="false" value="古典">古典</button>
+        <button aria-pressed="false" value="科幻">科幻</button>
+      </div>
+      <output></output>
+    </div>
+    <div class="shelf">
+      <a class="book" data-group="古典" href="https://wyf-classic-atlas.vercel.app/zhuangzi-atlas.html">
+        <img src="covers/zhuangzi.webp" alt="">
+        <h2>庄子</h2>
+        <p>古典 · 33篇</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/twenty-thousand-leagues.html">
+        <img src="covers/twenty-thousand-leagues.webp" alt="">
+        <h2>海底两万里</h2>
+        <p>科幻 · 儒勒·凡尔纳</p>
+      </a>
+      <a class="book" data-group="古典" href="https://wyf-classic-atlas.vercel.app/shanhaijing-atlas.html">
+        <img src="covers/shanhaijing.webp" alt="">
+        <h2>山海经</h2>
+        <p>古典 · 18卷</p>
+      </a>
+      <a class="book" data-group="古典" href="https://wyf-daodejing-atlas.vercel.app/">
+        <img src="covers/daodejing.webp" alt="">
+        <h2>道德经</h2>
+        <p>古典 · 81章</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/the-time-machine.html">
+        <img src="covers/the-time-machine.webp" alt="">
+        <h2>时间机器</h2>
+        <p>科幻 · H.G.威尔斯</p>
+      </a>
+      <a class="book" data-group="古典" href="https://wyf-classic-atlas.vercel.app/shijing-atlas.html">
+        <img src="covers/shijing.webp" alt="">
+        <h2>诗经</h2>
+        <p>古典 · 305首</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/journey-to-the-center.html">
+        <img src="covers/journey-to-the-center.webp" alt="" loading="lazy">
+        <h2>地心游记</h2>
+        <p>科幻 · 儒勒·凡尔纳</p>
+      </a>
+      <a class="book" data-group="古典" href="https://wyf-classic-atlas.vercel.app/chuci-atlas.html">
+        <img src="covers/chuci.webp" alt="" loading="lazy">
+        <h2>楚辞</h2>
+        <p>古典 · 65篇</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/frankenstein.html">
+        <img src="covers/frankenstein.webp" alt="" loading="lazy">
+        <h2>弗兰肯斯坦</h2>
+        <p>科幻 · 玛丽·雪莱</p>
+      </a>
+      <a class="book" data-group="古典" href="https://wyf-classic-atlas.vercel.app/lunyu-atlas.html">
+        <img src="covers/lunyu.webp" alt="" loading="lazy">
+        <h2>论语</h2>
+        <p>古典 · 20篇</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/from-the-earth-to-the-moon.html">
+        <img src="covers/from-the-earth-to-the-moon.webp" alt="" loading="lazy">
+        <h2>从地球到月球</h2>
+        <p>科幻 · 儒勒·凡尔纳</p>
+      </a>
+      <a class="book" data-group="古典" href="https://wyf-classic-atlas.vercel.app/caigentan-atlas.html">
+        <img src="covers/caigentan.webp" alt="" loading="lazy">
+        <h2>菜根谭</h2>
+        <p>古典 · 363则</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/the-war-of-the-worlds.html">
+        <img src="covers/the-war-of-the-worlds.webp" alt="" loading="lazy">
+        <h2>世界大战</h2>
+        <p>科幻 · H.G.威尔斯</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/doctor-moreau.html">
+        <img src="covers/doctor-moreau.webp" alt="" loading="lazy">
+        <h2>莫罗博士岛</h2>
+        <p>科幻 · H.G.威尔斯</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/a-princess-of-mars.html">
+        <img src="covers/a-princess-of-mars.webp" alt="" loading="lazy">
+        <h2>火星公主</h2>
+        <p>科幻 · 埃德加·赖斯·巴勒斯</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/flatland.html">
+        <img src="covers/flatland.webp" alt="" loading="lazy">
+        <h2>平面国</h2>
+        <p>科幻 · 埃德温·阿博特</p>
+      </a>
+      <a class="book" data-group="科幻" href="https://wyf-classic-sci-fi-atlas.vercel.app/books/jekyll-and-hyde.html">
+        <img src="covers/jekyll-and-hyde.webp" alt="" loading="lazy">
+        <h2>化身博士</h2>
+        <p>科幻 · 罗伯特·路易斯·史蒂文森</p>
+      </a>
+    </div>
+    <p id="empty" hidden>没有找到匹配的图册。<button>查看全部</button></p>
+  </main>
+  <footer>
+    <a href="https://wyf-classic-atlas.vercel.app/">古典图册原站 ↗</a>
+    <a href="https://wyf-classic-sci-fi-atlas.vercel.app/">科幻图册原站 ↗</a>
+    <a href="https://github.com/wyf027/illustrated-library/tree/main/project">图册源码 ↗</a>
+  </footer>
+</body>
+</html>

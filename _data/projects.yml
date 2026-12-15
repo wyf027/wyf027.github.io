@@ -1,27 +1,15 @@
-- name: 自定义Chrome Developer Tool
-  description: 在 Chrome 开发者工具里选取组件，查看选择器、尺寸与样式。
+- name: 浏览器上的IDE
+  description: 在浏览器终端中下载 Vite 模板、安装依赖并启动服务，保存代码后预览更新。
   tags:
-    - Chrome DevTools
-    - JavaScript
-    - TailwindCSS
-  preview_url: /projects/devframe-demo/
-  source_url: https://github.com/wyf027/personal-lab/tree/main/project/devframe-demo
-  demo: devframe
+    - React
+    - Nodepod
+    - Vite
+  preview_url: https://wyf-nodepod-demo.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/nodepod-demo
+  demo: nodepod
   revision: 2
   category: 工具
-  action: 在 Devframe 选取进度组件，跳转至 Elements 查看样式
-
-- name: RAG 全流程可视化
-  description: 可视化文档切分、检索、重排与答案生成过程。
-  tags:
-    - RAG
-    - JavaScript
-    - TailwindCSS
-  preview_url: https://wyf-rag-flow-demo.vercel.app/
-  source_url: https://github.com/wyf027/personal-lab/tree/main/project/rag-flow-demo
-  demo: rag
-  category: AI
-  action: 运行检索并查看步骤
+  action: 从终端创建 Vite 项目，编辑 main.js 并保存
 
 - name: le-e · 在终端里刷 LeetCode
   description: 在三栏工作区浏览题单、阅读中文题面，用 Micro 编写和测试解法。
@@ -35,6 +23,68 @@
   revision: 3
   category: 工具
   action: 从题单选题，用 Python 3 编写解法并演示执行与提交
+
+- name: 自定义Chrome Developer Tool
+  description: 在 Chrome 开发者工具里选取组件，查看选择器、尺寸与样式。
+  tags:
+    - Chrome DevTools
+    - JavaScript
+    - TailwindCSS
+  preview_url: /projects/devframe-demo/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/devframe-demo
+  demo: devframe
+  revision: 2
+  category: 工具
+  action: 在 Devframe 选取进度组件，跳转至 Elements 查看样式
+
+- name: LowCode 拖拽式页面搭建
+  description: 拖入布局框架和图表组件，保存草稿，将页面发布为可分享的链接。
+  tags:
+    - Vue
+    - Vite
+    - 低代码
+  preview_url: https://wyf-low-code.vercel.app/#/?diy=true
+  source_url: https://github.com/wyf027/low-code
+  result_url: /projects/lowcode/
+  demo: lowcode
+  revision: 2
+  category: 工具
+  action: 用 3 个框架和 6 个组件搭建、保存并发布工作台
+
+- name: 在 ChatGPT Work 上使用 Codex
+  description: 无需下载 Codex 桌面版，通过本机工作台的侧栏终端运行命令、查看结果。
+  tags:
+    - ChatGPT Work
+    - Codex
+    - 浏览器扩展
+  preview_url: https://local-workbench-codex.vercel.app/
+  demo: workbench
+  category: AI
+  action: 在本机工作台体验模拟任务
+
+- name: 图册索引
+  description: 从《庄子》到《海底两万里》，按书名或类别查找并阅读 17 本插画图册。
+  tags:
+    - 古典文学
+    - 科幻小说
+    - 插画
+  preview_url: /projects/atlas/
+  source_url: https://github.com/wyf027/illustrated-library/tree/main/project
+  demo: atlas
+  category: 阅读
+  action: 筛选科幻图册，搜索书名并打开阅读页
+
+- name: RAG 全流程可视化
+  description: 可视化文档切分、检索、重排与答案生成过程。
+  tags:
+    - RAG
+    - JavaScript
+    - TailwindCSS
+  preview_url: https://wyf-rag-flow-demo.vercel.app/
+  source_url: https://github.com/wyf027/personal-lab/tree/main/project/rag-flow-demo
+  demo: rag
+  category: AI
+  action: 运行检索并查看步骤
 
 - name: SiteHub 站点管理
   description: 自动同步四个平台的站点，按项目截图浏览、搜索和筛选。
@@ -58,18 +108,6 @@
   demo: leetcode
   category: 算法
   action: 筛选二分查找题目
-
-- name: 道德经交互翻页书册
-  description: 翻阅八十一章原文与山水插画，支持章目跳转、缩放和放大镜。
-  tags:
-    - HTML
-    - TailwindCSS
-    - 翻页书册
-  preview_url: https://wyf-daodejing-atlas.vercel.app/
-  source_url: https://github.com/wyf027/personal-lab/tree/main/project/daodejing-atlas
-  demo: daodejing
-  category: 阅读
-  action: 翻阅图文书页
 
 - name: AI 截图转前端代码
   description: 上传截图，使用自己的模型 Key 生成并预览前端代码。
@@ -106,28 +144,6 @@
   category: 工具
   action: 切换文件格式
 
-- name: 经典文献图册导航
-  description: 汇集庄子、菜根谭等经典作品的图册阅读入口。
-  tags:
-    - HTML
-    - 阅读
-  preview_url: https://wyf-classic-atlas.vercel.app/
-  source_url: https://github.com/wyf027/personal-lab/tree/main/project/classic-atlas
-  demo: classics
-  category: 阅读
-  action: 打开庄子图册
-
-- name: 科幻图册静态阅读索引
-  description: 浏览海底两万里、时间机器等公版科幻作品的简中图册索引。
-  tags:
-    - HTML
-    - 科幻
-  preview_url: https://wyf-classic-sci-fi-atlas.vercel.app/
-  source_url: https://github.com/wyf027/personal-lab/tree/main/project/classic-sci-fi-atlas
-  demo: sci-fi
-  category: 阅读
-  action: 切换海底两万里的章节
-
 - name: JavaScript 浏览器小游戏合集
   description: 收录多种可直接游玩的经典浏览器小游戏。
   tags:
@@ -152,19 +168,6 @@
   category: AI
   action: 更换技术栈并生成工作流
 
-- name: 浏览器上的IDE
-  description: 在浏览器终端中下载 Vite 模板、安装依赖并启动服务，保存代码后预览更新。
-  tags:
-    - React
-    - Nodepod
-    - Vite
-  preview_url: https://wyf-nodepod-demo.vercel.app/
-  source_url: https://github.com/wyf027/personal-lab/tree/main/project/nodepod-demo
-  demo: nodepod
-  revision: 2
-  category: 工具
-  action: 从终端创建 Vite 项目，编辑 main.js 并保存
-
 - name: HTML 原生文档流式更新
   description: 演示浏览器原生文档流式更新与局部渲染能力。
   tags:
@@ -175,20 +178,6 @@
   demo: html-stream
   category: 实验
   action: 观察订单模块依次更新
-
-- name: LowCode 拖拽式页面搭建
-  description: 拖入布局框架和图表组件，保存草稿，将页面发布为可分享的链接。
-  tags:
-    - Vue
-    - Vite
-    - 低代码
-  preview_url: https://wyf-low-code.vercel.app/#/?diy=true
-  source_url: https://github.com/wyf027/low-code
-  result_url: /projects/lowcode/
-  demo: lowcode
-  revision: 2
-  category: 工具
-  action: 用 3 个框架和 6 个组件搭建、保存并发布工作台
 
 - name: JavaScript 设计模式实验室
   description: 通过浏览器示例理解设计原则、策略模式和状态模式。
