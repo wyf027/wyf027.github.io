@@ -62,45 +62,17 @@
   category: AI
   action: 在本机工作台体验模拟任务
 
-- name: 图册索引
-  description: 按书名或类别查找 29 本图册，涵盖古典、科幻、中医、历史和心理学。
+- name: 图册、算法与游戏
+  description: 从图册和小游戏切换到题解、算法动画，或按平台浏览 Codeforces 和 AtCoder 中文题库。
   tags:
-    - 插画
-    - 目录检索
     - 在线阅读
-  preview_url: /projects/atlas/
-  source_url: https://github.com/wyf027/illustrated-library/tree/main/project
-  index_label: 图册索引
-  demo: atlas
-  revision: 2
-  category: 阅读
-  action: 筛选中医图册，搜索《伤寒论》并用目录跳转至第 366 页
-
-- name: 代码列表 · 算法书架
-  description: 按题号、题名或专题查找题解笔记、演示源码和视频，也可浏览项目列表。
-  tags:
-    - LeetCode
     - 算法
-    - 源码
-  preview_url: https://wyf027.github.io/leetcode-solu/
-  source_url: https://github.com/wyf027/leetcode-solu
-  index_label: 代码列表
-  demo: code-index
-  category: 算法
-  action: 在多解法中查找第 300 题，再切换到项目列表
-
-- name: 游戏列表 · 浏览器小游戏
-  description: 按中文名或英文名搜索 647 个小游戏入口，打开即可游玩。
-  tags:
-    - HTML
-    - JavaScript
-    - TailwindCSS
-  preview_url: https://wyf-classic-games.vercel.app/
-  source_url: https://github.com/wyf027/personal-lab/tree/main/project/classic-games
-  index_label: 游戏列表
-  demo: classic-games
-  category: 实验
-  action: 搜索小游戏
+    - 小游戏
+  preview_url: /projects/library/
+  source_url: https://github.com/wyf027/wyf027.github.io/tree/gh-pages/projects/library
+  demo: library
+  category: 合集
+  action: 在六个入口之间切换，预览图册、游戏、算法演示与中文题库
 
 - name: RAG 全流程可视化
   description: 可视化文档切分、检索、重排与答案生成过程。
@@ -125,18 +97,6 @@
   category: 工具
   action: 按平台筛选并切换视图
 
-- name: LeetCode 算法可视化推演
-  description: 用交互动画和分步说明理解算法题。
-  tags:
-    - Algorithms
-    - JavaScript
-    - TailwindCSS
-  preview_url: https://wyf-leetcode-interactive.vercel.app/
-  source_url: https://github.com/wyf027/algorithm-visualization/tree/main/project/leetcode-interactive
-  demo: leetcode
-  category: 算法
-  action: 筛选二分查找题目
-
 - name: AI 截图转前端代码
   description: 上传截图，使用自己的模型 Key 生成并预览前端代码。
   tags:
@@ -148,17 +108,6 @@
   demo: screenshot-to-code
   category: AI
   action: 选择文字生成示例
-
-- name: Codeforces · AtCoder 中文题库
-  description: 收录 20,470 道中文算法题，支持来源、算法标签、关键词筛选及比赛目录浏览。
-  tags:
-    - 算法
-    - Python
-    - HTML
-  preview_url: https://wyf-cp-zh.vercel.app/
-  demo: cp-zh
-  category: 算法
-  action: 筛选动态规划题目
 
 - name: 支持20+文件预览
   description: 演示文件选择、识别与浏览器内预览流程。
@@ -206,17 +155,6 @@
   demo: design-pattern
   category: 实验
   action: 切换电器状态
-
-- name: React 状态与列表渲染实验
-  description: 用小型示例观察 React 状态更新与列表渲染。
-  tags:
-    - React
-    - JavaScript
-  preview_url: https://wyf-react-demo.vercel.app/
-  source_url: https://github.com/wyf027/personal-lab/tree/main/project/react-demo
-  demo: react-list
-  category: 实验
-  action: 点击列表改变顺序
 
 - name: Web3 多钱包连接与账户交互
   description: 演示 Web3 钱包连接与账户交互界面。

@@ -1,0 +1,104 @@
+---
+layout: portfolio
+title: 图册、算法与游戏
+resources:
+  - id: atlas
+    name: 图册索引
+    description: 按书名或类别找图册，翻看插画和白话解读。再次打开时可以接着上次的进度读。
+    url: /projects/atlas/
+    action: 浏览图册
+    source: https://github.com/wyf027/illustrated-library/tree/main/project
+    demo: atlas
+  - id: code
+    name: 代码列表
+    description: 按题号、题名或专题查找算法笔记、演示源码和视频，对照阅读同一道题的不同解法。
+    url: /leetcode-solu/
+    action: 查看代码
+    source: https://github.com/wyf027/leetcode-solu
+    demo: code-index
+  - id: games
+    name: 游戏列表
+    description: 用中文名或英文名搜索浏览器小游戏，选中一款就能开始玩。
+    url: https://wyf-classic-games.vercel.app/
+    action: 挑选游戏
+    source: https://github.com/wyf027/personal-lab/tree/main/project/classic-games
+    demo: classic-games
+  - id: leetcode
+    name: LeetCode 算法可视化
+    description: 按算法专题选题，用动画逐步观察每轮运算中指针、数组和变量的变化。
+    url: https://wyf-leetcode-interactive.vercel.app/
+    action: 查看推演
+    source: https://github.com/wyf027/algorithm-visualization/tree/main/project/leetcode-interactive
+    demo: leetcode
+  - id: codeforces
+    name: Codeforces
+    description: 浏览 Codeforces 中文题面，按题号、算法标签或关键词筛选，查看题目要求和样例。
+    url: https://wyf-cp-zh.vercel.app/pages/problems-00001-01000.html?source=codeforces
+    action: 进入题库
+  - id: atcoder
+    name: AtCoder
+    description: 直接打开 AtCoder 中文题库，按比赛或算法标签找题，阅读输入输出说明和样例。
+    url: https://wyf-cp-zh.vercel.app/pages/problems-11001-12000.html?source=atcoder
+    action: 进入题库
+---
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · 吴杨帆</title>
+  <meta name="description" content="在线阅读图册、浏览代码和小游戏，观看 LeetCode 算法推演，查找 Codeforces 与 AtCoder 中文题目。">
+  <link rel="icon" href="/assets/images/favicon.png">
+  <script>try{if(localStorage.getItem('wyf-blog-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}</script>
+  <link rel="stylesheet" href="/assets/css/portfolio.css?v=3">
+  <link rel="stylesheet" href="./library.css">
+  <script src="./library.js" defer></script>
+</head>
+<body>
+  {% include home-icons.html %}
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="symbol-code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5m-3-14-4 18"/></symbol>
+    <symbol id="symbol-games" viewBox="0 0 24 24"><path d="M8 6h8q4 0 5 6l1 6q-1 4-5 0l-2-2H9l-2 2q-4 4-5 0l1-6q1-6 5-6Z"/><path d="M6 11h4M8 9v4m7-1h.2m2.6-2h.2"/></symbol>
+    <symbol id="symbol-leetcode" viewBox="0 0 24 24"><path d="M4 19v-6m5 6V4m6 15V9m5 10V6"/></symbol>
+    <symbol id="symbol-codeforces" viewBox="0 0 24 24"><path d="M7 4h10v6a5 5 0 0 1-10 0ZM7 6H3q0 7 5 7m9-7h4q0 7-5 7m-4 2v5m-4 0h8"/></symbol>
+    <symbol id="symbol-atcoder" viewBox="0 0 24 24"><path d="M4 21V4m0 0q4-3 8 0t8 0v10q-4 3-8 0t-8 0"/></symbol>
+  </svg>
+  <main>
+    <header>
+      <a href="/#projects"><svg aria-hidden="true"><use href="#i-ChevronRight"/></svg>我的作品</a>
+      <button type="button" id="theme" aria-label="切换主题"><svg aria-hidden="true"><use href="#i-Moon"/></svg></button>
+    </header>
+    <h1>{{ page.title }}</h1>
+    <div class="shelf">
+      <nav aria-label="合集目录">
+        {% for item in page.resources %}
+        <a data-entry="{{ item.id }}" href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">
+          <span><svg aria-hidden="true"><use href="#{% if item.id == 'atlas' %}i-BookOpen{% else %}symbol-{{ item.id }}{% endif %}"/></svg></span>
+          {{ item.name }}
+          <svg class="chevron" aria-hidden="true"><use href="#i-ChevronRight"/></svg>
+        </a>
+        {% endfor %}
+      </nav>
+      <div aria-live="polite">
+        {% for item in page.resources %}
+        <section data-panel="{{ item.id }}" {% unless forloop.first %}hidden{% endunless %}>
+          {% if item.demo %}
+          <video muted playsinline loop controls preload="none" poster="/assets/demos/{{ item.demo }}.jpg" data-src="/assets/demos/{{ item.demo }}.mp4" aria-label="{{ item.name }}演示"></video>
+          {% else %}
+          <a class="shot" href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer"><img src="./{{ item.id }}.jpg" alt="{{ item.name }} 中文题库预览" loading="lazy"></a>
+          {% endif %}
+          <div class="detail">
+            <h2>{{ item.name }}{% unless item.demo %} 中文题库{% endunless %}</h2>
+            <p>{{ item.description }}</p>
+            <div class="actions">
+              <a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.action }}<svg aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+              {% if item.source %}<a href="{{ item.source }}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-Github"/></svg>源码</a>{% endif %}
+            </div>
+          </div>
+        </section>
+        {% endfor %}
+      </div>
+    </div>
+  </main>
+</body>
+</html>
